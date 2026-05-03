@@ -1,0 +1,5433 @@
+{
+	"textures": [
+		{
+			"image": "UI2.png",
+			"size": {
+				"w": 2048,
+				"h": 2048
+			},
+			"sprites": [
+				{
+					"filename": "Main Action Bar/main_action_bar.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 829,
+						"h": 94
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/xp_cover.png",
+					"region": {
+						"x": 832,
+						"y": 1,
+						"w": 655,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Announcement/announcement_merge.png",
+					"region": {
+						"x": 1489,
+						"y": 1,
+						"w": 553,
+						"h": 115
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/xp_fill.png",
+					"region": {
+						"x": 832,
+						"y": 16,
+						"w": 652,
+						"h": 10
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "character_eq_merge1.png",
+					"region": {
+						"x": 832,
+						"y": 28,
+						"w": 619,
+						"h": 648
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/faction_mask.png",
+					"region": {
+						"x": 1453,
+						"y": 28,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/fe_1.png",
+					"region": {
+						"x": 1453,
+						"y": 64,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/fe_2.png",
+					"region": {
+						"x": 1453,
+						"y": 100,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Announcement/announce_top_border.png",
+					"region": {
+						"x": 1489,
+						"y": 118,
+						"w": 553,
+						"h": 18
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/fe_3.png",
+					"region": {
+						"x": 1453,
+						"y": 136,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Announcement/bottom_highlight.png",
+					"region": {
+						"x": 1489,
+						"y": 138,
+						"w": 541,
+						"h": 61
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/fe_4.png",
+					"region": {
+						"x": 1453,
+						"y": 172,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/down_h.png",
+					"region": {
+						"x": 2032,
+						"y": 138,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/down_n.png",
+					"region": {
+						"x": 2032,
+						"y": 155,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/down_p.png",
+					"region": {
+						"x": 2032,
+						"y": 172,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/up_h.png",
+					"region": {
+						"x": 2032,
+						"y": 189,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Announcement/head_highlight.png",
+					"region": {
+						"x": 1489,
+						"y": 201,
+						"w": 537,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/faction_icon.png",
+					"region": {
+						"x": 1453,
+						"y": 208,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/faction_mask.png",
+					"region": {
+						"x": 1453,
+						"y": 244,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/player_possition.png",
+					"region": {
+						"x": 2028,
+						"y": 206,
+						"w": 19,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/rail.png",
+					"region": {
+						"x": 2028,
+						"y": 233,
+						"w": 18,
+						"h": 495
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Box-Content-Pattern.png",
+					"region": {
+						"x": 1489,
+						"y": 253,
+						"w": 500,
+						"h": 500
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Buff-Debuff/buff_debuff_frame_negative.png",
+					"region": {
+						"x": 1453,
+						"y": 280,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Buff-Debuff/buff_debuff_frame_possitive.png",
+					"region": {
+						"x": 1453,
+						"y": 316,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/faction_icon.png",
+					"region": {
+						"x": 1453,
+						"y": 352,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/faction_mask.png",
+					"region": {
+						"x": 1453,
+						"y": 388,
+						"w": 34,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/target_cast_bar_portrait_frame.png",
+					"region": {
+						"x": 1991,
+						"y": 253,
+						"w": 35,
+						"h": 35
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_attack.png",
+					"region": {
+						"x": 1453,
+						"y": 424,
+						"w": 33,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_attack_d.png",
+					"region": {
+						"x": 1453,
+						"y": 459,
+						"w": 33,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_attack_e.png",
+					"region": {
+						"x": 1453,
+						"y": 494,
+						"w": 33,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_normal.png",
+					"region": {
+						"x": 1453,
+						"y": 529,
+						"w": 33,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_normal_disabled.png",
+					"region": {
+						"x": 1453,
+						"y": 563,
+						"w": 33,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_normal_event.png",
+					"region": {
+						"x": 1453,
+						"y": 597,
+						"w": 33,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lids_bottom_left.png",
+					"region": {
+						"x": 1453,
+						"y": 631,
+						"w": 33,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lids_bottom_right.png",
+					"region": {
+						"x": 1453,
+						"y": 664,
+						"w": 33,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_portrait_frame.png",
+					"region": {
+						"x": 1991,
+						"y": 730,
+						"w": 54,
+						"h": 54
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lids_top_left.png",
+					"region": {
+						"x": 1991,
+						"y": 290,
+						"w": 33,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lids_top_right.png",
+					"region": {
+						"x": 1991,
+						"y": 323,
+						"w": 33,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_entry_example.png",
+					"region": {
+						"x": 1991,
+						"y": 356,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_entry_frame.png",
+					"region": {
+						"x": 1991,
+						"y": 390,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_entry_mask.png",
+					"region": {
+						"x": 1991,
+						"y": 424,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Buff-Debuff/target_bd_example_icon.png",
+					"region": {
+						"x": 1991,
+						"y": 458,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/Drop-Up/dub_h.png",
+					"region": {
+						"x": 1991,
+						"y": 492,
+						"w": 32,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/Drop-Up/dub_n.png",
+					"region": {
+						"x": 1991,
+						"y": 509,
+						"w": 32,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/Drop-Up/dub_p.png",
+					"region": {
+						"x": 1991,
+						"y": 526,
+						"w": 32,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Buff-Debuff/target_buff_debuff_mask.png",
+					"region": {
+						"x": 1991,
+						"y": 543,
+						"w": 31,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/casted_ability_example.png",
+					"region": {
+						"x": 1991,
+						"y": 576,
+						"w": 31,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/target_cast_bar_portrait_mask.png",
+					"region": {
+						"x": 1991,
+						"y": 609,
+						"w": 31,
+						"h": 31
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_box_frame.png",
+					"region": {
+						"x": 1991,
+						"y": 642,
+						"w": 30,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/slider_h_d.png",
+					"region": {
+						"x": 1991,
+						"y": 674,
+						"w": 16,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_hide_h.png",
+					"region": {
+						"x": 2009,
+						"y": 674,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_hide_n.png",
+					"region": {
+						"x": 2009,
+						"y": 693,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/up_n.png",
+					"region": {
+						"x": 2009,
+						"y": 712,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "character_eq_merge3.png",
+					"region": {
+						"x": 1,
+						"y": 97,
+						"w": 619,
+						"h": 648
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "item_holder.png",
+					"region": {
+						"x": 622,
+						"y": 97,
+						"w": 208,
+						"h": 54
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_hp_fill.png",
+					"region": {
+						"x": 622,
+						"y": 153,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_blue.png",
+					"region": {
+						"x": 622,
+						"y": 168,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_cyan.png",
+					"region": {
+						"x": 622,
+						"y": 183,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_desaturated.png",
+					"region": {
+						"x": 622,
+						"y": 198,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_lightgreen.png",
+					"region": {
+						"x": 622,
+						"y": 213,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_orange.png",
+					"region": {
+						"x": 622,
+						"y": 228,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_purple.png",
+					"region": {
+						"x": 622,
+						"y": 243,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_resource_fill_yellow.png",
+					"region": {
+						"x": 622,
+						"y": 258,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_fill_hp.png",
+					"region": {
+						"x": 622,
+						"y": 273,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_blue.png",
+					"region": {
+						"x": 622,
+						"y": 288,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_cyan.png",
+					"region": {
+						"x": 622,
+						"y": 303,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_desaturated.png",
+					"region": {
+						"x": 622,
+						"y": 318,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_lightgreen.png",
+					"region": {
+						"x": 622,
+						"y": 333,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_orange.png",
+					"region": {
+						"x": 622,
+						"y": 348,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_purple.png",
+					"region": {
+						"x": 622,
+						"y": 363,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_resource_fill_yellow.png",
+					"region": {
+						"x": 622,
+						"y": 378,
+						"w": 205,
+						"h": 13
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_fill.png",
+					"region": {
+						"x": 622,
+						"y": 393,
+						"w": 204,
+						"h": 7
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/minimap_frame.png",
+					"region": {
+						"x": 622,
+						"y": 402,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small NPC Bar/snpcb_empty_frame.png",
+					"region": {
+						"x": 622,
+						"y": 604,
+						"w": 198,
+						"h": 10
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/quest_border.png",
+					"region": {
+						"x": 822,
+						"y": 604,
+						"w": 7,
+						"h": 88
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "character_eq_merge2.png",
+					"region": {
+						"x": 831,
+						"y": 678,
+						"w": 619,
+						"h": 639
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small NPC Bar/snpcb_fill_hp.png",
+					"region": {
+						"x": 622,
+						"y": 616,
+						"w": 196,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/mini_map_mask.png",
+					"region": {
+						"x": 622,
+						"y": 626,
+						"w": 193,
+						"h": 192
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/expand_symbol.png",
+					"region": {
+						"x": 817,
+						"y": 694,
+						"w": 12,
+						"h": 12
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/vertical_border.png",
+					"region": {
+						"x": 817,
+						"y": 708,
+						"w": 6,
+						"h": 21
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_hovered_effect.png",
+					"region": {
+						"x": 1452,
+						"y": 697,
+						"w": 28,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_pressed_effect.png",
+					"region": {
+						"x": 1452,
+						"y": 727,
+						"w": 28,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Box-Content-Pattern2.png",
+					"region": {
+						"x": 1482,
+						"y": 755,
+						"w": 500,
+						"h": 500
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_example_portrait.png",
+					"region": {
+						"x": 1984,
+						"y": 786,
+						"w": 63,
+						"h": 63
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Buff-Debuff/cooldown.png",
+					"region": {
+						"x": 1452,
+						"y": 757,
+						"w": 28,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/chat_side_block.png",
+					"region": {
+						"x": 1452,
+						"y": 787,
+						"w": 27,
+						"h": 172
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_level_circle.png",
+					"region": {
+						"x": 1452,
+						"y": 961,
+						"w": 27,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_level_circle.png",
+					"region": {
+						"x": 1452,
+						"y": 991,
+						"w": 27,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_d.png",
+					"region": {
+						"x": 1452,
+						"y": 1021,
+						"w": 27,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_h.png",
+					"region": {
+						"x": 1452,
+						"y": 1050,
+						"w": 27,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_n.png",
+					"region": {
+						"x": 1452,
+						"y": 1079,
+						"w": 27,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_p.png",
+					"region": {
+						"x": 1452,
+						"y": 1108,
+						"w": 27,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "token_battalion.png",
+					"region": {
+						"x": 1452,
+						"y": 1137,
+						"w": 26,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "token_skirmish.png",
+					"region": {
+						"x": 1452,
+						"y": 1169,
+						"w": 26,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "token_squad.png",
+					"region": {
+						"x": 1452,
+						"y": 1201,
+						"w": 26,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "token_war.png",
+					"region": {
+						"x": 1452,
+						"y": 1233,
+						"w": 26,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_portrait_mask.png",
+					"region": {
+						"x": 1984,
+						"y": 851,
+						"w": 61,
+						"h": 61
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Tooltip/tooltip_9_slice.png",
+					"region": {
+						"x": 1984,
+						"y": 914,
+						"w": 54,
+						"h": 54
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/mab_frame.png",
+					"region": {
+						"x": 1984,
+						"y": 970,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/mab_icon_example.png",
+					"region": {
+						"x": 1984,
+						"y": 1024,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/mab_mask.png",
+					"region": {
+						"x": 1984,
+						"y": 1078,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_ammo.png",
+					"region": {
+						"x": 1984,
+						"y": 1132,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_artifact.png",
+					"region": {
+						"x": 1984,
+						"y": 1182,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_belt.png",
+					"region": {
+						"x": 1984,
+						"y": 1232,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/text_container.png",
+					"region": {
+						"x": 1480,
+						"y": 1257,
+						"w": 451,
+						"h": 174
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_boots.png",
+					"region": {
+						"x": 1933,
+						"y": 1257,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/inventory_h.png",
+					"region": {
+						"x": 1452,
+						"y": 1265,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/inventory_n.png",
+					"region": {
+						"x": 1452,
+						"y": 1292,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "simple_box.png",
+					"region": {
+						"x": 1933,
+						"y": 1307,
+						"w": 108,
+						"h": 90
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/chat_bubble_symbol.png",
+					"region": {
+						"x": 1983,
+						"y": 1282,
+						"w": 22,
+						"h": 21
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/down_d.png",
+					"region": {
+						"x": 2007,
+						"y": 1282,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_hide_p.png",
+					"region": {
+						"x": 2030,
+						"y": 1282,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "tab_hovered.png",
+					"region": {
+						"x": 1933,
+						"y": 1399,
+						"w": 101,
+						"h": 26
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "tab_pressed.png",
+					"region": {
+						"x": 1933,
+						"y": 1427,
+						"w": 101,
+						"h": 26
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/links_panel.png",
+					"region": {
+						"x": 1,
+						"y": 747,
+						"w": 435,
+						"h": 44
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "rep_fill_green.png",
+					"region": {
+						"x": 438,
+						"y": 747,
+						"w": 179,
+						"h": 4
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "rep_fill_red.png",
+					"region": {
+						"x": 438,
+						"y": 753,
+						"w": 179,
+						"h": 4
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "rep_fill_yellow.png",
+					"region": {
+						"x": 438,
+						"y": 759,
+						"w": 179,
+						"h": 4
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/target_cast_fill.png",
+					"region": {
+						"x": 438,
+						"y": 765,
+						"w": 175,
+						"h": 7
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/stats_carving.png",
+					"region": {
+						"x": 438,
+						"y": 774,
+						"w": 169,
+						"h": 159
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_merge1.png",
+					"region": {
+						"x": 609,
+						"y": 820,
+						"w": 216,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_base.png",
+					"region": {
+						"x": 609,
+						"y": 868,
+						"w": 216,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_entry_merge_1.png",
+					"region": {
+						"x": 609,
+						"y": 909,
+						"w": 213,
+						"h": 60
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Announcement/announce_bottom_border.png",
+					"region": {
+						"x": 1,
+						"y": 793,
+						"w": 428,
+						"h": 10
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/type_box.png",
+					"region": {
+						"x": 1,
+						"y": 805,
+						"w": 424,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_panel_merge.png",
+					"region": {
+						"x": 1,
+						"y": 837,
+						"w": 365,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "box_portrait_mask.png",
+					"region": {
+						"x": 368,
+						"y": 837,
+						"w": 68,
+						"h": 68
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_base.png",
+					"region": {
+						"x": 1,
+						"y": 886,
+						"w": 365,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "equipment_box_icon.png",
+					"region": {
+						"x": 368,
+						"y": 907,
+						"w": 68,
+						"h": 68
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/drop_background.png",
+					"region": {
+						"x": 438,
+						"y": 935,
+						"w": 169,
+						"h": 105
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_entry_merge_2.png",
+					"region": {
+						"x": 609,
+						"y": 971,
+						"w": 213,
+						"h": 54
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_entry_base.png",
+					"region": {
+						"x": 609,
+						"y": 1027,
+						"w": 213,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "item_roll_box.png",
+					"region": {
+						"x": 1,
+						"y": 928,
+						"w": 348,
+						"h": 100
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/up_p.png",
+					"region": {
+						"x": 351,
+						"y": 928,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/down_h.png",
+					"region": {
+						"x": 351,
+						"y": 945,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/down_n.png",
+					"region": {
+						"x": 351,
+						"y": 962,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/portrait_mask.png",
+					"region": {
+						"x": 367,
+						"y": 977,
+						"w": 68,
+						"h": 68
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/down_p.png",
+					"region": {
+						"x": 351,
+						"y": 979,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/up_h.png",
+					"region": {
+						"x": 351,
+						"y": 996,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/up_n.png",
+					"region": {
+						"x": 351,
+						"y": 1013,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/clock_panel.png",
+					"region": {
+						"x": 437,
+						"y": 1042,
+						"w": 167,
+						"h": 29
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "item_roll_box1.png",
+					"region": {
+						"x": 1,
+						"y": 1030,
+						"w": 348,
+						"h": 100
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/up_p.png",
+					"region": {
+						"x": 351,
+						"y": 1030,
+						"w": 14,
+						"h": 15
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/boss_frame.png",
+					"region": {
+						"x": 351,
+						"y": 1047,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/dd_h.png",
+					"region": {
+						"x": 431,
+						"y": 1073,
+						"w": 165,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "reputation_bg.png",
+					"region": {
+						"x": 598,
+						"y": 1077,
+						"w": 192,
+						"h": 62
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "normal_box_no_close.png",
+					"region": {
+						"x": 351,
+						"y": 1127,
+						"w": 245,
+						"h": 259
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "glean_h.png",
+					"region": {
+						"x": 792,
+						"y": 1077,
+						"w": 37,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "glean_n.png",
+					"region": {
+						"x": 792,
+						"y": 1117,
+						"w": 37,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/location_black_bg.png",
+					"region": {
+						"x": 598,
+						"y": 1141,
+						"w": 191,
+						"h": 41
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "need_h.png",
+					"region": {
+						"x": 791,
+						"y": 1157,
+						"w": 38,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "token_bg.png",
+					"region": {
+						"x": 598,
+						"y": 1184,
+						"w": 190,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "need_n.png",
+					"region": {
+						"x": 790,
+						"y": 1197,
+						"w": 38,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_hp_fill.png",
+					"region": {
+						"x": 598,
+						"y": 1233,
+						"w": 190,
+						"h": 12
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "need_p.png",
+					"region": {
+						"x": 790,
+						"y": 1237,
+						"w": 38,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_bar_and_state.png",
+					"region": {
+						"x": 1,
+						"y": 1132,
+						"w": 347,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/down_h.png",
+					"region": {
+						"x": 431,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/down_n.png",
+					"region": {
+						"x": 454,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/down_p.png",
+					"region": {
+						"x": 477,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/up_d.png",
+					"region": {
+						"x": 500,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/up_h.png",
+					"region": {
+						"x": 523,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/up_n.png",
+					"region": {
+						"x": 546,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/up_p.png",
+					"region": {
+						"x": 569,
+						"y": 1103,
+						"w": 21,
+						"h": 20
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/minimap_example_map.png",
+					"region": {
+						"x": 598,
+						"y": 1247,
+						"w": 188,
+						"h": 188
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zoom_pannel.png",
+					"region": {
+						"x": 788,
+						"y": 1277,
+						"w": 41,
+						"h": 89
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "timer_frame_empty.png",
+					"region": {
+						"x": 1,
+						"y": 1182,
+						"w": 336,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_frame_merge.png",
+					"region": {
+						"x": 1,
+						"y": 1208,
+						"w": 333,
+						"h": 87
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_frame_base.png",
+					"region": {
+						"x": 1,
+						"y": 1297,
+						"w": 333,
+						"h": 77
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_frame_base.png",
+					"region": {
+						"x": 1,
+						"y": 1376,
+						"w": 333,
+						"h": 77
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "normal_box_with_close.png",
+					"region": {
+						"x": 336,
+						"y": 1388,
+						"w": 245,
+						"h": 259
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "roll_items_timer_fill.png",
+					"region": {
+						"x": 1,
+						"y": 1455,
+						"w": 318,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_skill_bar.png",
+					"region": {
+						"x": 1,
+						"y": 1465,
+						"w": 308,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_party_leader.png",
+					"region": {
+						"x": 311,
+						"y": 1465,
+						"w": 23,
+						"h": 29
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/talents_h.png",
+					"region": {
+						"x": 311,
+						"y": 1496,
+						"w": 23,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "special_box.png",
+					"region": {
+						"x": 1,
+						"y": 1515,
+						"w": 306,
+						"h": 356
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/inventory_p.png",
+					"region": {
+						"x": 309,
+						"y": 1523,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/worldmap_h.png",
+					"region": {
+						"x": 309,
+						"y": 1550,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/worldmap_n.png",
+					"region": {
+						"x": 309,
+						"y": 1577,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/worldmap_p.png",
+					"region": {
+						"x": 309,
+						"y": 1604,
+						"w": 25,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/mainmenu_h.png",
+					"region": {
+						"x": 309,
+						"y": 1631,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/chat_rail.png",
+					"region": {
+						"x": 1,
+						"y": 1873,
+						"w": 18,
+						"h": 136
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/slot_cast_effect.png",
+					"region": {
+						"x": 1,
+						"y": 2011,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/Drop-Up/drop_up_frame_holder.png",
+					"region": {
+						"x": 21,
+						"y": 1873,
+						"w": 42,
+						"h": 131
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_merge.png",
+					"region": {
+						"x": 39,
+						"y": 2006,
+						"w": 274,
+						"h": 41
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Tooltip/item_tooltip.png",
+					"region": {
+						"x": 309,
+						"y": 1657,
+						"w": 287,
+						"h": 325
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_show_h.png",
+					"region": {
+						"x": 65,
+						"y": 1984,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Tooltip/item_border.png",
+					"region": {
+						"x": 65,
+						"y": 2003,
+						"w": 262,
+						"h": 1
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_icon_frame.png",
+					"region": {
+						"x": 315,
+						"y": 2006,
+						"w": 41,
+						"h": 41
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_show_n.png",
+					"region": {
+						"x": 84,
+						"y": 1984,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/blue_show_p.png",
+					"region": {
+						"x": 103,
+						"y": 1984,
+						"w": 17,
+						"h": 17
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "rep_empty_frame.png",
+					"region": {
+						"x": 122,
+						"y": 1873,
+						"w": 185,
+						"h": 10
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/mail_icon.png",
+					"region": {
+						"x": 122,
+						"y": 1984,
+						"w": 22,
+						"h": 16
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/target_cast_bar_empty_merge.png",
+					"region": {
+						"x": 65,
+						"y": 1885,
+						"w": 236,
+						"h": 35
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/elite_frame.png",
+					"region": {
+						"x": 146,
+						"y": 1922,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/normal_frame.png",
+					"region": {
+						"x": 226,
+						"y": 1922,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Player Bar/spb_empty_frame.png",
+					"region": {
+						"x": 306,
+						"y": 1984,
+						"w": 134,
+						"h": 10
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_hp_fill.png",
+					"region": {
+						"x": 329,
+						"y": 1996,
+						"w": 147,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Faction Emblems/faction_frame.png",
+					"region": {
+						"x": 358,
+						"y": 2006,
+						"w": 40,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Buff-Debuff/pbd_mask.png",
+					"region": {
+						"x": 400,
+						"y": 2006,
+						"w": 40,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/faction_frame.png",
+					"region": {
+						"x": 442,
+						"y": 2006,
+						"w": 40,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_hp.png",
+					"region": {
+						"x": 442,
+						"y": 1984,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_blue.png",
+					"region": {
+						"x": 478,
+						"y": 1994,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_cyan.png",
+					"region": {
+						"x": 580,
+						"y": 1984,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button_background.png",
+					"region": {
+						"x": 484,
+						"y": 2004,
+						"w": 43,
+						"h": 43
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/aabf_icon_example.png",
+					"region": {
+						"x": 529,
+						"y": 2004,
+						"w": 42,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/acb_bg.png",
+					"region": {
+						"x": 573,
+						"y": 2004,
+						"w": 42,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_desaturated.png",
+					"region": {
+						"x": 616,
+						"y": 1994,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/acb_frame.png",
+					"region": {
+						"x": 617,
+						"y": 2004,
+						"w": 42,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/acb_mask.png",
+					"region": {
+						"x": 661,
+						"y": 2004,
+						"w": 42,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Buff-Debuff/pdb_example_icon.png",
+					"region": {
+						"x": 705,
+						"y": 2004,
+						"w": 42,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/faction_frame.png",
+					"region": {
+						"x": 749,
+						"y": 2004,
+						"w": 40,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/Content Scoll/slider_n.png",
+					"region": {
+						"x": 65,
+						"y": 1922,
+						"w": 16,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/slider_h_d.png",
+					"region": {
+						"x": 83,
+						"y": 1922,
+						"w": 16,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_portrait_example.png",
+					"region": {
+						"x": 101,
+						"y": 1922,
+						"w": 40,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/quest_track_panel.png",
+					"region": {
+						"x": 583,
+						"y": 1455,
+						"w": 95,
+						"h": 84
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_lightgreen.png",
+					"region": {
+						"x": 583,
+						"y": 1437,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/rare_frame.png",
+					"region": {
+						"x": 583,
+						"y": 1541,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/dd_n.png",
+					"region": {
+						"x": 583,
+						"y": 1621,
+						"w": 165,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_portrait_frame.png",
+					"region": {
+						"x": 663,
+						"y": 1541,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_portrait_frame.png",
+					"region": {
+						"x": 680,
+						"y": 1455,
+						"w": 78,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_orange.png",
+					"region": {
+						"x": 721,
+						"y": 1437,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_frame_merge1.png",
+					"region": {
+						"x": 743,
+						"y": 1535,
+						"w": 299,
+						"h": 71
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_purple.png",
+					"region": {
+						"x": 743,
+						"y": 1608,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_portrait_frame.png",
+					"region": {
+						"x": 760,
+						"y": 1455,
+						"w": 71,
+						"h": 71
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "box_portrait_frame.png",
+					"region": {
+						"x": 833,
+						"y": 1455,
+						"w": 70,
+						"h": 70
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player and Target Frame Progressions/example_portrait.png",
+					"region": {
+						"x": 905,
+						"y": 1455,
+						"w": 70,
+						"h": 70
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_portrait_example.png",
+					"region": {
+						"x": 977,
+						"y": 1455,
+						"w": 70,
+						"h": 70
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_fill_resrouce_yellow.png",
+					"region": {
+						"x": 859,
+						"y": 1433,
+						"w": 136,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/mainmenu_n.png",
+					"region": {
+						"x": 831,
+						"y": 1319,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/mainmenu_p.png",
+					"region": {
+						"x": 831,
+						"y": 1345,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Player Bar/spb_fill_hp.png",
+					"region": {
+						"x": 859,
+						"y": 1443,
+						"w": 132,
+						"h": 8
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_portrait_mask.png",
+					"region": {
+						"x": 788,
+						"y": 1368,
+						"w": 38,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Cast Bar/target_cast_bar_empty.png",
+					"region": {
+						"x": 788,
+						"y": 1408,
+						"w": 236,
+						"h": 23
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/dd_p.png",
+					"region": {
+						"x": 828,
+						"y": 1371,
+						"w": 165,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_bracers.png",
+					"region": {
+						"x": 858,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_chest.png",
+					"region": {
+						"x": 908,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_dogtags.png",
+					"region": {
+						"x": 958,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_base.png",
+					"region": {
+						"x": 995,
+						"y": 1369,
+						"w": 274,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_gloves.png",
+					"region": {
+						"x": 1008,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_helmet.png",
+					"region": {
+						"x": 1058,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_implant.png",
+					"region": {
+						"x": 1108,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_insignia.png",
+					"region": {
+						"x": 1158,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_pants.png",
+					"region": {
+						"x": 1208,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "eq_slot_weapon.png",
+					"region": {
+						"x": 1258,
+						"y": 1319,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_state_frame.png",
+					"region": {
+						"x": 1026,
+						"y": 1408,
+						"w": 65,
+						"h": 44
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Stats/drop_entry_highlight.png",
+					"region": {
+						"x": 1308,
+						"y": 1319,
+						"w": 165,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "tab_selected.png",
+					"region": {
+						"x": 1308,
+						"y": 1346,
+						"w": 101,
+						"h": 26
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/support_h.png",
+					"region": {
+						"x": 1271,
+						"y": 1369,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_portrait_example.png",
+					"region": {
+						"x": 1411,
+						"y": 1346,
+						"w": 48,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Scroll/slider_n.png",
+					"region": {
+						"x": 1461,
+						"y": 1346,
+						"w": 16,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "tab_not_selected.png",
+					"region": {
+						"x": 1298,
+						"y": 1374,
+						"w": 99,
+						"h": 26
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/support_n.png",
+					"region": {
+						"x": 1271,
+						"y": 1395,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_portrait_example.png",
+					"region": {
+						"x": 1399,
+						"y": 1399,
+						"w": 70,
+						"h": 70
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Companion Frame and Action Bar/companion_base_frame.png",
+					"region": {
+						"x": 1093,
+						"y": 1421,
+						"w": 299,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "glean_p.png",
+					"region": {
+						"x": 1049,
+						"y": 1454,
+						"w": 37,
+						"h": 38
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/minimap_frame_merge.png",
+					"region": {
+						"x": 1088,
+						"y": 1470,
+						"w": 233,
+						"h": 221
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_interract.png",
+					"region": {
+						"x": 1049,
+						"y": 1494,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_interract_d.png",
+					"region": {
+						"x": 1044,
+						"y": 1533,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_interract_e.png",
+					"region": {
+						"x": 1044,
+						"y": 1572,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Frame/player_portrait_mask.png",
+					"region": {
+						"x": 1323,
+						"y": 1470,
+						"w": 68,
+						"h": 68
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/channel_event.png",
+					"region": {
+						"x": 881,
+						"y": 1608,
+						"w": 94,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/channel_hovered.png",
+					"region": {
+						"x": 977,
+						"y": 1611,
+						"w": 94,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target Frame/target_portrait_mask.png",
+					"region": {
+						"x": 791,
+						"y": 1618,
+						"w": 68,
+						"h": 68
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_loot.png",
+					"region": {
+						"x": 750,
+						"y": 1618,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/support_p.png",
+					"region": {
+						"x": 718,
+						"y": 1651,
+						"w": 25,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "item_example.png",
+					"region": {
+						"x": 745,
+						"y": 1657,
+						"w": 44,
+						"h": 44
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_d2.png",
+					"region": {
+						"x": 718,
+						"y": 1677,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/channel_not_selected.png",
+					"region": {
+						"x": 861,
+						"y": 1635,
+						"w": 94,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Chat/channel_selected.png",
+					"region": {
+						"x": 598,
+						"y": 1651,
+						"w": 94,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/missions_h.png",
+					"region": {
+						"x": 694,
+						"y": 1651,
+						"w": 22,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_button_holder.png",
+					"region": {
+						"x": 598,
+						"y": 1678,
+						"w": 92,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_h2.png",
+					"region": {
+						"x": 692,
+						"y": 1678,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "item_slot_empty.png",
+					"region": {
+						"x": 957,
+						"y": 1638,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/slot_casting_effect.png",
+					"region": {
+						"x": 1005,
+						"y": 1638,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_n2.png",
+					"region": {
+						"x": 1053,
+						"y": 1638,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "close_p2.png",
+					"region": {
+						"x": 1053,
+						"y": 1664,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/slot_cooldown_effect.png",
+					"region": {
+						"x": 861,
+						"y": 1662,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/slot_hovered_effect.png",
+					"region": {
+						"x": 909,
+						"y": 1662,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/slot_pressed_effect.png",
+					"region": {
+						"x": 791,
+						"y": 1688,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/skills_h.png",
+					"region": {
+						"x": 839,
+						"y": 1688,
+						"w": 20,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/add_d.png",
+					"region": {
+						"x": 754,
+						"y": 1703,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/add_h.png",
+					"region": {
+						"x": 718,
+						"y": 1703,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/add_n.png",
+					"region": {
+						"x": 692,
+						"y": 1704,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/add_p.png",
+					"region": {
+						"x": 754,
+						"y": 1729,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/down_d.png",
+					"region": {
+						"x": 718,
+						"y": 1729,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_portirat_mask.png",
+					"region": {
+						"x": 598,
+						"y": 1727,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Buff-Debuff/pbd_negative_buff.png",
+					"region": {
+						"x": 646,
+						"y": 1727,
+						"w": 44,
+						"h": 44
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/down_h.png",
+					"region": {
+						"x": 692,
+						"y": 1730,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Target of Target/tot_portrait_frame.png",
+					"region": {
+						"x": 957,
+						"y": 1686,
+						"w": 46,
+						"h": 46
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Buff-Debuff/pbd_positive_buff.png",
+					"region": {
+						"x": 1005,
+						"y": 1686,
+						"w": 44,
+						"h": 44
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/down_n.png",
+					"region": {
+						"x": 1051,
+						"y": 1690,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_loot_d.png",
+					"region": {
+						"x": 861,
+						"y": 1710,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/skills_n.png",
+					"region": {
+						"x": 839,
+						"y": 1715,
+						"w": 20,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_loot_e.png",
+					"region": {
+						"x": 791,
+						"y": 1736,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/down_p.png",
+					"region": {
+						"x": 830,
+						"y": 1742,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lock_d.png",
+					"region": {
+						"x": 754,
+						"y": 1755,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lock_h.png",
+					"region": {
+						"x": 718,
+						"y": 1755,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lock_n.png",
+					"region": {
+						"x": 692,
+						"y": 1756,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_repair.png",
+					"region": {
+						"x": 646,
+						"y": 1773,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_repair_d.png",
+					"region": {
+						"x": 598,
+						"y": 1775,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_repair_e.png",
+					"region": {
+						"x": 900,
+						"y": 1710,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_talk.png",
+					"region": {
+						"x": 598,
+						"y": 1814,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_talk_d.png",
+					"region": {
+						"x": 598,
+						"y": 1853,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_talk_e.png",
+					"region": {
+						"x": 598,
+						"y": 1892,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_trade.png",
+					"region": {
+						"x": 598,
+						"y": 1931,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_trade_d.png",
+					"region": {
+						"x": 637,
+						"y": 1812,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Cursors/cursor_trade_e.png",
+					"region": {
+						"x": 637,
+						"y": 1851,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_icon.png",
+					"region": {
+						"x": 637,
+						"y": 1890,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Cast Bar/pcb_icon_mask.png",
+					"region": {
+						"x": 637,
+						"y": 1929,
+						"w": 37,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/slot_cooldown_effect.png",
+					"region": {
+						"x": 676,
+						"y": 1812,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_leader.png",
+					"region": {
+						"x": 685,
+						"y": 1782,
+						"w": 21,
+						"h": 26
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/talents_n.png",
+					"region": {
+						"x": 708,
+						"y": 1782,
+						"w": 23,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/slot_hovered_effect.png",
+					"region": {
+						"x": 676,
+						"y": 1850,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Additional Action Bar Frames/slot_pressed_effects.png",
+					"region": {
+						"x": 676,
+						"y": 1888,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player Buff-Debuff/cooldown_bg.png",
+					"region": {
+						"x": 676,
+						"y": 1926,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_hide_h.png",
+					"region": {
+						"x": 714,
+						"y": 1809,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/talents_p.png",
+					"region": {
+						"x": 733,
+						"y": 1781,
+						"w": 23,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_hide_n.png",
+					"region": {
+						"x": 714,
+						"y": 1847,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_hide_p.png",
+					"region": {
+						"x": 714,
+						"y": 1885,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_show_h.png",
+					"region": {
+						"x": 714,
+						"y": 1923,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/missions_n.png",
+					"region": {
+						"x": 718,
+						"y": 1961,
+						"w": 22,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/missions_p.png",
+					"region": {
+						"x": 742,
+						"y": 1961,
+						"w": 22,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_show_n.png",
+					"region": {
+						"x": 752,
+						"y": 1808,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "left_arrow_h.png",
+					"region": {
+						"x": 758,
+						"y": 1781,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "left_arrow_n.png",
+					"region": {
+						"x": 781,
+						"y": 1775,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Quest Tracking/qt_show_p.png",
+					"region": {
+						"x": 752,
+						"y": 1846,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_hide_h.png",
+					"region": {
+						"x": 752,
+						"y": 1884,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_hide_n.png",
+					"region": {
+						"x": 752,
+						"y": 1922,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_hide_p.png",
+					"region": {
+						"x": 766,
+						"y": 1960,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_show_h.png",
+					"region": {
+						"x": 791,
+						"y": 1998,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_show_n.png",
+					"region": {
+						"x": 790,
+						"y": 1802,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "left_arrow_p.png",
+					"region": {
+						"x": 804,
+						"y": 1775,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "right_arrow_h.png",
+					"region": {
+						"x": 827,
+						"y": 1775,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Social Panel/sp_show_p.png",
+					"region": {
+						"x": 790,
+						"y": 1840,
+						"w": 36,
+						"h": 36
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "right_arrow_n.png",
+					"region": {
+						"x": 790,
+						"y": 1878,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "right_arrow_p.png",
+					"region": {
+						"x": 790,
+						"y": 1905,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/character_h.png",
+					"region": {
+						"x": 790,
+						"y": 1932,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/character_n.png",
+					"region": {
+						"x": 804,
+						"y": 1959,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/character_p.png",
+					"region": {
+						"x": 813,
+						"y": 1878,
+						"w": 21,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/skills_p.png",
+					"region": {
+						"x": 813,
+						"y": 1905,
+						"w": 20,
+						"h": 25
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/lock_p.png",
+					"region": {
+						"x": 813,
+						"y": 1932,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/unlock_d.png",
+					"region": {
+						"x": 835,
+						"y": 1905,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/unlock_h.png",
+					"region": {
+						"x": 827,
+						"y": 1958,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/unlock_n.png",
+					"region": {
+						"x": 839,
+						"y": 1931,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/unlock_p.png",
+					"region": {
+						"x": 829,
+						"y": 1984,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/up_d.png",
+					"region": {
+						"x": 853,
+						"y": 1957,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/up_h.png",
+					"region": {
+						"x": 829,
+						"y": 2010,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/up_n.png",
+					"region": {
+						"x": 855,
+						"y": 1983,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Main Action Bar/up_p.png",
+					"region": {
+						"x": 855,
+						"y": 2009,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zin_d.png",
+					"region": {
+						"x": 828,
+						"y": 1802,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zin_h.png",
+					"region": {
+						"x": 850,
+						"y": 1768,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zin_n.png",
+					"region": {
+						"x": 828,
+						"y": 1828,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zin_p.png",
+					"region": {
+						"x": 836,
+						"y": 1854,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zout_d.png",
+					"region": {
+						"x": 861,
+						"y": 1880,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zout_h.png",
+					"region": {
+						"x": 865,
+						"y": 1906,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zout_n.png",
+					"region": {
+						"x": 879,
+						"y": 1932,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Minimap/zout_p.png",
+					"region": {
+						"x": 854,
+						"y": 1794,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Party Frames/party_level_circle.png",
+					"region": {
+						"x": 854,
+						"y": 1820,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/social_h.png",
+					"region": {
+						"x": 862,
+						"y": 1846,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/social_n.png",
+					"region": {
+						"x": 887,
+						"y": 1872,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Small Links Panel and Icons/social_p.png",
+					"region": {
+						"x": 891,
+						"y": 1898,
+						"w": 24,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:271a1c98682f807dca157d15feaa8495:67974b5503a2dce740b5c2787a107337:2e45160bf36b4642102b085af4afd333$"
+	}
+}

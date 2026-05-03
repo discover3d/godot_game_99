@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://ct4nohhgebn3a"]
+
+[ext_resource type="Theme" uid="uid://cq8aavlwmfvxj" path="res://Resources/Themes/Wood.tres" id="1_277ci"]
+[ext_resource type="StyleBox" uid="uid://ylxxnhonygx0" path="res://Resources/Textures/WoodPanel.tres" id="1_kqei6"]
+[ext_resource type="Script" path="res://Components/Encounter/ActionMenu/ActionMenu.cs" id="2_rtnpj"]
+
+[node name="ActionMenu" type="PanelContainer" node_paths=PackedStringArray("SpeedLabel")]
+custom_minimum_size = Vector2(1920, 200)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -200.0
+offset_right = 1920.0
+grow_vertical = 0
+theme = ExtResource("1_277ci")
+theme_override_styles/panel = ExtResource("1_kqei6")
+script = ExtResource("2_rtnpj")
+SpeedLabel = NodePath("Panel/SpeedLabel")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 2
+
+[node name="SpeedLabel" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = -1792.0
+offset_bottom = -149.0
+text = "ft"

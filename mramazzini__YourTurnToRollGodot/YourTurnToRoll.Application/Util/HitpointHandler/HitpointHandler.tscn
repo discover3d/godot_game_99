@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cq41o3qifgcip"]
+
+[ext_resource type="Script" path="res://Util/HitpointHandler/HitpointHandler.cs" id="1_8vtf2"]
+
+[node name="HitpointHandler" type="Node"]
+script = ExtResource("1_8vtf2")

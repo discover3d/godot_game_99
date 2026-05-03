@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://baclmtkwd7c57"
+path="res://.godot/imported/WoodLight.fnt-0ea3cab95f6f7467c247ce9a85b47957.fontdata"
+
+[deps]
+
+source_file="res://Resources/Fonts/WoodLight.fnt"
+dest_files=["res://.godot/imported/WoodLight.fnt-0ea3cab95f6f7467c247ce9a85b47957.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

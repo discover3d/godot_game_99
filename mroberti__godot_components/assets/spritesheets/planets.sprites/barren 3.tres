@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://blsbqxqmkp2wc"]
+
+[ext_resource type="Texture2D" uid="uid://dolmrptquqapk" path="res://assets/spritesheets/planets.png" id="1_6hnrv"]
+
+[resource]
+atlas = ExtResource("1_6hnrv")
+region = Rect2(826, 1, 190, 190)
+margin = Rect2(12, 11, 23, 23)

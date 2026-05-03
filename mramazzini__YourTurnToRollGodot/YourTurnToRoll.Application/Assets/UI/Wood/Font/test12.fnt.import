@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://cgiaa70dh4tdo"
+path="res://.godot/imported/test12.fnt-79413e70e9443bf6476e2b2339071eee.fontdata"
+
+[deps]
+
+source_file="res://Assets/UI/Wood/Font/test12.fnt"
+dest_files=["res://.godot/imported/test12.fnt-79413e70e9443bf6476e2b2339071eee.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

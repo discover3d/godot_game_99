@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3 uid="uid://cti2rje775ls8"]
+
+[ext_resource type="Script" path="res://scripts/ui/debug_ui.gd" id="1_ceasf"]
+
+[node name="DebugUIRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ceasf")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ControlRoot" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DebugBRLabel" type="Label" parent="CanvasLayer/ControlRoot"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -50.0
+offset_top = -26.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Debug"
+
+[node name="DebugBLLabel" type="Label" parent="CanvasLayer/ControlRoot"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -26.0
+offset_right = 50.0
+grow_vertical = 0
+text = "Debug"
+
+[node name="DebugTRLabel" type="Label" parent="CanvasLayer/ControlRoot"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -50.0
+offset_bottom = 26.0
+grow_horizontal = 0
+text = "Debug"
+
+[node name="DebugTLLabel" type="Label" parent="CanvasLayer/ControlRoot"]
+layout_mode = 1
+offset_right = 50.0
+offset_bottom = 26.0
+text = "Debug"

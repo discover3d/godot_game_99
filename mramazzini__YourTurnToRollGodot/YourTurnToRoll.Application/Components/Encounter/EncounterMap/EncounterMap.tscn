@@ -1,0 +1,29 @@
+[gd_scene load_steps=6 format=3 uid="uid://cb8nnyvb5gk85"]
+
+[ext_resource type="TileSet" uid="uid://jnio7twvgk45" path="res://Resources/TileSets/OutdoorTiles.tres" id="1_rkvqw"]
+[ext_resource type="Script" path="res://Components/Encounter/EncounterMap/EncounterMap.cs" id="2_mb250"]
+[ext_resource type="Script" path="res://Components/Encounter/EncounterMap/MapOverlay.cs" id="3_8hygs"]
+[ext_resource type="Texture2D" uid="uid://dy3nee8jbg72l" path="res://Assets/UI/Overlay/GreenOverlay.png" id="4_y3e4m"]
+[ext_resource type="Texture2D" uid="uid://bqrvvcvueqisb" path="res://Assets/UI/taran.png" id="5_5xuip"]
+
+[node name="EncounterMap" type="TileMapLayer"]
+tile_set = ExtResource("1_rkvqw")
+script = ExtResource("2_mb250")
+
+[node name="MapOverlay" type="Control" parent="." node_paths=PackedStringArray("Tracer")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_8hygs")
+Tracer = NodePath("Tracer")
+
+[node name="Tracer" type="Sprite2D" parent="MapOverlay"]
+modulate = Color(1, 1, 1, 0.509804)
+texture = ExtResource("4_y3e4m")
+
+[node name="Taran" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(1314, 830)
+scale = Vector2(39.484, 46.9397)
+texture = ExtResource("5_5xuip")

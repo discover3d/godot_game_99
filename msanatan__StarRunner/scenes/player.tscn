@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://bqxcj66nerqf4"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_pl537"]
+[ext_resource type="ArrayMesh" uid="uid://48e7m6osx024" path="res://assets/models/PlayerShip/PlayerShip.obj" id="1_t25uq"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tbriv"]
+points = PackedVector3Array(1.61848, 0.485714, 2.33132, -0.492075, 0.387323, -1.35, -3.45329, 0.701461, 0.0652062, -0.215662, -0.0539682, 3.0873, 3.45329, 0.593482, -0.582191, 0.431323, 1.0254, -1.23004, 1.39592, 0.020244, -0.862215, -0.323155, 0.701461, 2.43945, 1.61848, 0.0540106, 2.54758, -1.61848, 0.0540106, 2.54758, -1.72597, -0.0539682, -1.12192, 3.45329, 0.701461, 0.0652062, -3.45329, 0.377841, -0.582191, 3.45329, 0.377841, -0.582191, -0.431323, 1.0254, -1.23004, -0.323155, 0.593482, 2.87105, 0.492075, 0.387323, -1.35, -1.61848, 0.377841, 2.54758, 0.323155, 0.701461, 2.43945, 1.55337, 0, 0.524199, -3.45329, 0.593482, -0.582191, -3.45329, 0.377841, 0.0652062, 0.323155, 0.593482, 2.87105, 3.45329, 0.377841, 0.0652062, 0.215662, -0.0539682, 3.0873, 1.61848, 0.377841, 2.54758, 1.60815, 0.0834801, -0.992995, -1.55337, 0, 1.88332, 1.55337, 0, 1.88332, -0.492075, 0.58401, -1.35, -1.61848, 0.485714, 2.33132, 0.492075, 0.58401, -1.35)
+
+[node name="Player" type="CharacterBody3D"]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
+motion_mode = 1
+script = ExtResource("1_pl537")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = ExtResource("1_t25uq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_tbriv")
+
+[node name="LaserSpawnPoint01" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0.125, 1.25)
+
+[node name="LaserSpawnPoint02" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.125, 1.25)

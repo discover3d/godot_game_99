@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://bvnfxqjgplow3"]
+
+[ext_resource type="Texture2D" uid="uid://c3efbgokar6qq" path="res://assets/spritesheets/UI2_sheet/UI2.png" id="1_7os72"]
+
+[resource]
+atlas = ExtResource("1_7os72")
+region = Rect2(766, 1960, 36, 36)

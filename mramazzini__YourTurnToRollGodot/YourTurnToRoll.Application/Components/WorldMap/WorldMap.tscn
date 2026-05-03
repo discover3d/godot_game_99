@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://cnuc571qklml7"]
+
+[ext_resource type="TileSet" uid="uid://burgybtnlb8fb" path="res://Resources/TileSets/woodhex.tres" id="1_kjuwk"]
+[ext_resource type="Script" path="res://Components/WorldMap/WorldMap.cs" id="2_m8hpr"]
+[ext_resource type="PackedScene" uid="uid://bmugiponaprk" path="res://Util/Cameras/MapCamera.tscn" id="3_xci8o"]
+
+[node name="WorldMap" type="Node2D" node_paths=PackedStringArray("_eventLayer", "_recalcButton", "_tileLayer")]
+script = ExtResource("2_m8hpr")
+_eventLayer = NodePath("EventLayer")
+_recalcButton = NodePath("CanvasLayer/Button")
+_tileLayer = NodePath("TileLayer")
+
+[node name="TileLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 253, 255, 1, 0, 73, 0, 20, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_kjuwk")
+rendering_quadrant_size = 96
+
+[node name="EventLayer" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_kjuwk")
+
+[node name="MapCamera" parent="." instance=ExtResource("3_xci8o")]
+zoom = Vector2(0.1, 0.1)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Button" type="Button" parent="CanvasLayer"]
+offset_right = 58.0
+offset_bottom = 31.0
+text = "Recalc"

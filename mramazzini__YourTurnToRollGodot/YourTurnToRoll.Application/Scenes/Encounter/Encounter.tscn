@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqi4t0kqpinlg"]
+
+[ext_resource type="Script" path="res://Scenes/Encounter/Encounter.cs" id="1_7k35h"]
+[ext_resource type="PackedScene" uid="uid://cxtjvqrvisiow" path="res://Components/Encounter/EncounterHud/EncounterHud.tscn" id="2_0jyqr"]
+[ext_resource type="PackedScene" uid="uid://cb8nnyvb5gk85" path="res://Components/Encounter/EncounterMap/EncounterMap.tscn" id="2_px6hf"]
+[ext_resource type="Script" path="res://Util/Cameras/MapCamera.cs" id="3_p4mvl"]
+
+[node name="Encounter" type="Node2D"]
+script = ExtResource("1_7k35h")
+
+[node name="EncounterMap" parent="." instance=ExtResource("2_px6hf")]
+
+[node name="MapCamera" type="Camera2D" parent="."]
+script = ExtResource("3_p4mvl")
+
+[node name="EncounterHud" parent="." instance=ExtResource("2_0jyqr")]

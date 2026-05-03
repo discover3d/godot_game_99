@@ -1,0 +1,348 @@
+{
+	"textures": [
+		{
+			"image": "planets.png",
+			"size": {
+				"w": 1024,
+				"h": 1024
+			},
+			"sprites": [
+				{
+					"filename": "burning 1.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 210,
+						"h": 210
+					},
+					"margin": {
+						"x": 2,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "shattered 1.png",
+					"region": {
+						"x": 213,
+						"y": 1,
+						"w": 204,
+						"h": 179
+					},
+					"margin": {
+						"x": 6,
+						"y": 18,
+						"w": 9,
+						"h": 34
+					}
+				},
+				{
+					"filename": "water 2.png",
+					"region": {
+						"x": 419,
+						"y": 1,
+						"w": 202,
+						"h": 202
+					},
+					"margin": {
+						"x": 5,
+						"y": 6,
+						"w": 11,
+						"h": 11
+					}
+				},
+				{
+					"filename": "barren 2.png",
+					"region": {
+						"x": 213,
+						"y": 182,
+						"w": 202,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 11,
+						"h": 13
+					}
+				},
+				{
+					"filename": "barren 1.png",
+					"region": {
+						"x": 1,
+						"y": 213,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "burning 2.png",
+					"region": {
+						"x": 623,
+						"y": 1,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "barren 3.png",
+					"region": {
+						"x": 826,
+						"y": 1,
+						"w": 190,
+						"h": 190
+					},
+					"margin": {
+						"x": 12,
+						"y": 11,
+						"w": 23,
+						"h": 23
+					}
+				},
+				{
+					"filename": "barren 4.png",
+					"region": {
+						"x": 826,
+						"y": 193,
+						"w": 190,
+						"h": 190
+					},
+					"margin": {
+						"x": 12,
+						"y": 11,
+						"w": 23,
+						"h": 23
+					}
+				},
+				{
+					"filename": "temperate 2.png",
+					"region": {
+						"x": 623,
+						"y": 203,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "temperate 3.png",
+					"region": {
+						"x": 417,
+						"y": 205,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "toxic 1.png",
+					"region": {
+						"x": 204,
+						"y": 384,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "toxic 2.png",
+					"region": {
+						"x": 1,
+						"y": 415,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "shattered 2.png",
+					"region": {
+						"x": 826,
+						"y": 385,
+						"w": 187,
+						"h": 160
+					},
+					"margin": {
+						"x": 19,
+						"y": 13,
+						"w": 26,
+						"h": 53
+					}
+				},
+				{
+					"filename": "warm 2.png",
+					"region": {
+						"x": 620,
+						"y": 405,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "cold 1.png",
+					"region": {
+						"x": 823,
+						"y": 547,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "water 1.png",
+					"region": {
+						"x": 407,
+						"y": 407,
+						"w": 201,
+						"h": 200
+					},
+					"margin": {
+						"x": 6,
+						"y": 6,
+						"w": 12,
+						"h": 13
+					}
+				},
+				{
+					"filename": "cold 2.png",
+					"region": {
+						"x": 204,
+						"y": 586,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "gas 1.png",
+					"region": {
+						"x": 1,
+						"y": 617,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "gas 2.png",
+					"region": {
+						"x": 1,
+						"y": 819,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "temperate 1.png",
+					"region": {
+						"x": 610,
+						"y": 607,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "temperate 4.png",
+					"region": {
+						"x": 406,
+						"y": 609,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				},
+				{
+					"filename": "warm 1.png",
+					"region": {
+						"x": 203,
+						"y": 788,
+						"w": 200,
+						"h": 200
+					},
+					"margin": {
+						"x": 7,
+						"y": 6,
+						"w": 13,
+						"h": 13
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:ebe968931c000d53ae836128a0739fc7:0343667d912de2dae9a739e38cef1760:2493f13ffa4ebbb4721691d9c6581028$"
+	}
+}

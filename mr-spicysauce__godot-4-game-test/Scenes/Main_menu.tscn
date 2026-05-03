@@ -1,0 +1,222 @@
+[gd_scene load_steps=13 format=3 uid="uid://buq1rsy3uqxof"]
+
+[ext_resource type="Texture2D" uid="uid://v3otat4c3c3h" path="res://2D_textuers/Partical.png" id="1_samod"]
+[ext_resource type="Script" path="res://Scripts/Main_menu.gd" id="1_tib2y"]
+
+[sub_resource type="Gradient" id="Gradient_jbckj"]
+colors = PackedColorArray(0.610701, 0.732265, 0.732475, 1, 0.866667, 1, 1, 0.196078)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_310s6"]
+gradient = SubResource("Gradient_jbckj")
+
+[sub_resource type="Curve" id="Curve_jsbqn"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.779221, 0.9), -0.583333, -0.583333, 0, 0, Vector2(1, 0), -6.49091, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_fv1qg"]
+curve = SubResource("Curve_jsbqn")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_b5y43"]
+emission_shape = 3
+emission_box_extents = Vector3(1000, 1, 1)
+particle_flag_disable_z = true
+gravity = Vector3(0, 98, 0)
+orbit_velocity_min = 0.0
+orbit_velocity_max = 0.0
+scale_curve = SubResource("CurveTexture_fv1qg")
+color_ramp = SubResource("GradientTexture1D_310s6")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o7dvw"]
+
+[sub_resource type="Gradient" id="Gradient_1lx3f"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_0mrb2"]
+gradient = SubResource("Gradient_1lx3f")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tqow3"]
+lifetime_randomness = 0.49
+emission_shape = 3
+emission_box_extents = Vector3(58.276, 50, 1)
+spread = 180.0
+gravity = Vector3(100, 0, 0)
+color = Color(0.894118, 0.890196, 1, 0.407843)
+color_ramp = SubResource("GradientTexture1D_0mrb2")
+turbulence_noise_scale = 10.0
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_buigr"]
+lifetime_randomness = 0.49
+emission_shape = 3
+emission_box_extents = Vector3(58.276, 50, 1)
+spread = 180.0
+gravity = Vector3(100, 0, 0)
+color = Color(0.894118, 0.890196, 1, 0.407843)
+color_ramp = SubResource("GradientTexture1D_0mrb2")
+turbulence_noise_scale = 10.0
+
+[node name="Root" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tib2y")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.913725, 0.913725, 0.913725, 1)
+metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="HBoxContainer"]
+amount = 128
+process_material = SubResource("ParticleProcessMaterial_b5y43")
+texture = ExtResource("1_samod")
+lifetime = 4.0
+trail_enabled = true
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="New_game" type="Button" parent="MarginContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.443137, 0.443137, 0.443137, 1)
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_o7dvw")
+text = "New Game"
+alignment = 0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="MarginContainer/HBoxContainer2/VBoxContainer/New_game"]
+visible = false
+show_behind_parent = true
+position = Vector2(-150, 50)
+amount = 32
+process_material = SubResource("ParticleProcessMaterial_tqow3")
+texture = ExtResource("1_samod")
+lifetime = 4.0
+speed_scale = 2.46
+randomness = 1.0
+trail_enabled = true
+trail_lifetime = 0.25
+
+[node name="Load_game" type="Button" parent="MarginContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.443137, 0.443137, 0.443137, 1)
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_o7dvw")
+text = "Load Game"
+alignment = 0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="MarginContainer/HBoxContainer2/VBoxContainer/Load_game"]
+visible = false
+show_behind_parent = true
+position = Vector2(-142, 47)
+amount = 32
+process_material = SubResource("ParticleProcessMaterial_buigr")
+texture = ExtResource("1_samod")
+lifetime = 4.0
+speed_scale = 2.5
+randomness = 1.0
+trail_enabled = true
+trail_lifetime = 0.25
+
+[node name="Options" type="Button" parent="MarginContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.443137, 0.443137, 0.443137, 1)
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_o7dvw")
+text = "Options"
+alignment = 0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="MarginContainer/HBoxContainer2/VBoxContainer/Options"]
+visible = false
+show_behind_parent = true
+position = Vector2(-144, 52)
+amount = 32
+process_material = SubResource("ParticleProcessMaterial_buigr")
+texture = ExtResource("1_samod")
+lifetime = 4.0
+speed_scale = 2.5
+randomness = 1.0
+trail_enabled = true
+trail_lifetime = 0.25
+
+[node name="Test_start_game" type="Button" parent="MarginContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.443137, 0.443137, 0.443137, 1)
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_o7dvw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_o7dvw")
+text = "Test Game"
+alignment = 0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="MarginContainer/HBoxContainer2/VBoxContainer/Test_start_game"]
+visible = false
+show_behind_parent = true
+position = Vector2(-141, 58)
+amount = 32
+process_material = SubResource("ParticleProcessMaterial_buigr")
+texture = ExtResource("1_samod")
+lifetime = 4.0
+speed_scale = 2.5
+randomness = 1.0
+trail_enabled = true
+trail_lifetime = 0.25
+
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer2/VBoxContainer/New_game" to="." method="_on_new_game_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer2/VBoxContainer/New_game" to="." method="_on_new_game_mouse_exited"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer2/VBoxContainer/Load_game" to="." method="_on_load_game_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer2/VBoxContainer/Load_game" to="." method="_on_load_game_mouse_exited"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer2/VBoxContainer/Options" to="." method="_on_options_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer2/VBoxContainer/Options" to="." method="_on_options_mouse_exited"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer2/VBoxContainer/Test_start_game" to="." method="_on_test_start_game_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer2/VBoxContainer/Test_start_game" to="." method="_on_test_start_game_mouse_exited"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer2/VBoxContainer/Test_start_game" to="." method="_on_test_start_game_pressed"]

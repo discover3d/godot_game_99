@@ -1,0 +1,16 @@
+[remap]
+
+importer="codeandweb.texturepacker_import_spritesheet"
+type="Resource"
+uid="uid://fycjc2d3nkmj"
+path="res://.godot/imported/planets.tpsheet-1018fc09d328d84979e9f71abac2dc14.res"
+
+[deps]
+
+files=["res://assets/spritesheets/planets.sprites/burning 1.tres", "res://assets/spritesheets/planets.sprites/shattered 1.tres", "res://assets/spritesheets/planets.sprites/water 2.tres", "res://assets/spritesheets/planets.sprites/barren 2.tres", "res://assets/spritesheets/planets.sprites/barren 1.tres", "res://assets/spritesheets/planets.sprites/burning 2.tres", "res://assets/spritesheets/planets.sprites/barren 3.tres", "res://assets/spritesheets/planets.sprites/barren 4.tres", "res://assets/spritesheets/planets.sprites/temperate 2.tres", "res://assets/spritesheets/planets.sprites/temperate 3.tres", "res://assets/spritesheets/planets.sprites/toxic 1.tres", "res://assets/spritesheets/planets.sprites/toxic 2.tres", "res://assets/spritesheets/planets.sprites/shattered 2.tres", "res://assets/spritesheets/planets.sprites/warm 2.tres", "res://assets/spritesheets/planets.sprites/cold 1.tres", "res://assets/spritesheets/planets.sprites/water 1.tres", "res://assets/spritesheets/planets.sprites/cold 2.tres", "res://assets/spritesheets/planets.sprites/gas 1.tres", "res://assets/spritesheets/planets.sprites/gas 2.tres", "res://assets/spritesheets/planets.sprites/temperate 1.tres", "res://assets/spritesheets/planets.sprites/temperate 4.tres", "res://assets/spritesheets/planets.sprites/warm 1.tres"]
+
+source_file="res://assets/spritesheets/planets.tpsheet"
+dest_files=["res://.godot/imported/planets.tpsheet-1018fc09d328d84979e9f71abac2dc14.res", "res://assets/spritesheets/planets.sprites/burning 1.tres", "res://assets/spritesheets/planets.sprites/shattered 1.tres", "res://assets/spritesheets/planets.sprites/water 2.tres", "res://assets/spritesheets/planets.sprites/barren 2.tres", "res://assets/spritesheets/planets.sprites/barren 1.tres", "res://assets/spritesheets/planets.sprites/burning 2.tres", "res://assets/spritesheets/planets.sprites/barren 3.tres", "res://assets/spritesheets/planets.sprites/barren 4.tres", "res://assets/spritesheets/planets.sprites/temperate 2.tres", "res://assets/spritesheets/planets.sprites/temperate 3.tres", "res://assets/spritesheets/planets.sprites/toxic 1.tres", "res://assets/spritesheets/planets.sprites/toxic 2.tres", "res://assets/spritesheets/planets.sprites/shattered 2.tres", "res://assets/spritesheets/planets.sprites/warm 2.tres", "res://assets/spritesheets/planets.sprites/cold 1.tres", "res://assets/spritesheets/planets.sprites/water 1.tres", "res://assets/spritesheets/planets.sprites/cold 2.tres", "res://assets/spritesheets/planets.sprites/gas 1.tres", "res://assets/spritesheets/planets.sprites/gas 2.tres", "res://assets/spritesheets/planets.sprites/temperate 1.tres", "res://assets/spritesheets/planets.sprites/temperate 4.tres", "res://assets/spritesheets/planets.sprites/warm 1.tres"]
+
+[params]
+

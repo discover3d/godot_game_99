@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://eo11ojqt15oh"]
+
+[ext_resource type="Script" path="res://Controller/SceneController/SceneController.cs" id="1_qsg4v"]
+
+[node name="SceneController" type="Node"]
+script = ExtResource("1_qsg4v")

@@ -1,0 +1,70 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "YourTurnToRoll.Services/1.0.0": {
+        "dependencies": {
+          "Udun.FastNoiseLite": "1.0.1",
+          "YourTurnToRoll.Core": "1.0.0"
+        },
+        "runtime": {
+          "YourTurnToRoll.Services.dll": {}
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Udun.FastNoiseLite/1.0.1": {
+        "runtime": {
+          "lib/net8.0/Udun.FastNoiseLite.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "YourTurnToRoll.Core/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "YourTurnToRoll.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "YourTurnToRoll.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Udun.FastNoiseLite/1.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l9IbzJ0SAZG6G5K2CSY7Jp5yuDb9EilSp7xqY6dw3DS1usLwr1D+U7/9L+ajWFS2bQ1TtqxEO2/a9B/CNhgjJw==",
+      "path": "udun.fastnoiselite/1.0.1",
+      "hashPath": "udun.fastnoiselite.1.0.1.nupkg.sha512"
+    },
+    "YourTurnToRoll.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

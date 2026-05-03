@@ -1,0 +1,11 @@
+# Created by Kenney (www.kenney.nl)
+
+newmtl custom6(Clone)
+Kd 0.8 0.145 0.145
+
+newmtl custom5(Clone)
+Kd 0 0 0
+
+newmtl custom7(Clone)
+Kd 1 0.994 0.073
+

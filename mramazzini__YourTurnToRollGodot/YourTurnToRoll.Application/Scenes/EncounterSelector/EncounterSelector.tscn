@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://dvkh7tfr3bsym"]
+
+[ext_resource type="Theme" uid="uid://cq8aavlwmfvxj" path="res://Resources/Themes/Wood.tres" id="1_h0ipe"]
+[ext_resource type="Script" path="res://Scenes/EncounterSelector/EncounterSelector.cs" id="1_sdycd"]
+[ext_resource type="PackedScene" uid="uid://dm61jborya5so" path="res://Components/PanelSelector/PanelSelector.tscn" id="2_4msva"]
+
+[node name="EncounterSelector" type="Control" node_paths=PackedStringArray("Options")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 576.0
+offset_top = 324.0
+offset_right = -576.0
+offset_bottom = -324.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme = ExtResource("1_h0ipe")
+script = ExtResource("1_sdycd")
+Options = [NodePath("AspectRatioContainer/PreviewContainer/OptionA"), NodePath("AspectRatioContainer/PreviewContainer/OptionB"), NodePath("AspectRatioContainer/PreviewContainer/OptionC")]
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.924606, 1)
+
+[node name="PreviewContainer" type="HBoxContainer" parent="AspectRatioContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 16
+
+[node name="OptionA" parent="AspectRatioContainer/PreviewContainer" instance=ExtResource("2_4msva")]
+layout_mode = 2
+
+[node name="OptionB" parent="AspectRatioContainer/PreviewContainer" instance=ExtResource("2_4msva")]
+layout_mode = 2
+
+[node name="OptionC" parent="AspectRatioContainer/PreviewContainer" instance=ExtResource("2_4msva")]
+layout_mode = 2

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://djof78socoxwj"]
+
+[ext_resource type="Script" path="res://addons/ECS/Entity/entity.gd" id="1_67sdc"]
+
+[node name="Entity" type="Node3D"]
+script = ExtResource("1_67sdc")

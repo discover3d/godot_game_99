@@ -1,0 +1,23 @@
+# -------------------------------------------------------------------------------
+# GODOT
+# -------------------------------------------------------------------------------
+# Godot 4+ specific ignores
+godot/.godot/
+
+# Godot-specific ignores
+godot/.import/
+godot/export.cfg
+godot/builds/
+
+# Imported translations (automatically generated from CSV files)
+godot/*.translation
+
+# Mono-specific ignores
+godot/.mono/
+godot/data_*/
+godot/mono_crash.*.json
+# -------------------------------------------------------------------------------
+# RUST
+# -------------------------------------------------------------------------------
+rust/
+lib/

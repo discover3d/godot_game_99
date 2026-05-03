@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://csdeuidxi5i8h"]
+
+[ext_resource type="Script" path="res://scripts/laser.gd" id="1_7uboj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6yhjf"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wt8qs"]
+material = SubResource("StandardMaterial3D_6yhjf")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwdu8"]
+
+[node name="Laser" type="Area3D"]
+transform = Transform3D(0.25, 0, 0, 0, -1.09278e-08, -0.25, 0, 0.25, -1.09278e-08, 0, 0, 0)
+script = ExtResource("1_7uboj")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CapsuleMesh_wt8qs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_jwdu8")

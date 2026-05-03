@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d31ssaos0ysk0"]
+
+[ext_resource type="Script" path="res://Util/Movement/MovementLogic.cs" id="1_hqu6k"]
+
+[node name="MovementLogic" type="Node"]
+script = ExtResource("1_hqu6k")

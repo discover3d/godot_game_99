@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cld6tmlgthtk3"]
+
+[ext_resource type="SpriteFrames" uid="uid://dmrrcwe12xnyk" path="res://Resources/Animations/Bat.tres" id="1_3v1g8"]
+[ext_resource type="Script" path="res://Creatures/Bat/Bat.cs" id="2_dt6hm"]
+
+[node name="Bat" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_3v1g8")
+animation = &"idle"
+offset = Vector2(0, -8)
+script = ExtResource("2_dt6hm")

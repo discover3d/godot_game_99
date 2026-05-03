@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bfrklyfu7wxol"]
+
+[ext_resource type="Texture2D" uid="uid://05bk05h1k63w" path="res://Assets/UI/Wood/UI_Wood_Flat.png" id="1_onnnr"]
+
+[resource]
+content_margin_left = 80.0
+content_margin_top = 16.0
+content_margin_bottom = 16.0
+texture = ExtResource("1_onnnr")
+region_rect = Rect2(2, 2, 76, 12)

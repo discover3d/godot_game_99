@@ -1,0 +1,1863 @@
+{
+	"textures": [
+		{
+			"image": "all_ships-0.png",
+			"size": {
+				"w": 2048,
+				"h": 2048
+			},
+			"sprites": [
+				{
+					"filename": "e3 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 502,
+						"h": 502
+					},
+					"margin": {
+						"x": 5,
+						"y": 5,
+						"w": 10,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e4 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 502,
+						"h": 502
+					},
+					"margin": {
+						"x": 5,
+						"y": 5,
+						"w": 10,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e8 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 502,
+						"h": 502
+					},
+					"margin": {
+						"x": 5,
+						"y": 5,
+						"w": 10,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e11 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 502,
+						"h": 502
+					},
+					"margin": {
+						"x": 5,
+						"y": 5,
+						"w": 10,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e1 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e2 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e5 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e6 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e7 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e9 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e10 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 505,
+						"w": 482,
+						"h": 500
+					},
+					"margin": {
+						"x": 30,
+						"y": 6,
+						"w": 30,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e12 starbase.png",
+					"region": {
+						"x": 1,
+						"y": 1007,
+						"w": 424,
+						"h": 442
+					},
+					"margin": {
+						"x": 6,
+						"y": 56,
+						"w": 88,
+						"h": 70
+					}
+				},
+				{
+					"filename": "alienshiptex.png",
+					"region": {
+						"x": 1,
+						"y": 1451,
+						"w": 260,
+						"h": 272
+					},
+					"margin": {
+						"x": 22,
+						"y": 6,
+						"w": 38,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e4 dreadnought.png",
+					"region": {
+						"x": 1,
+						"y": 1725,
+						"w": 376,
+						"h": 250
+					},
+					"margin": {
+						"x": 2,
+						"y": 4,
+						"w": 2,
+						"h": 11
+					}
+				},
+				{
+					"filename": "alien10005.png",
+					"region": {
+						"x": 1,
+						"y": 1977,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "spshipspr1.png",
+					"region": {
+						"x": 67,
+						"y": 1977,
+						"w": 64,
+						"h": 62
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 2
+					}
+				},
+				{
+					"filename": "e1 destroyer.png",
+					"region": {
+						"x": 133,
+						"y": 1977,
+						"w": 91,
+						"h": 60
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e7 destroyer.png",
+					"region": {
+						"x": 226,
+						"y": 1977,
+						"w": 91,
+						"h": 60
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "speedship.png",
+					"region": {
+						"x": 319,
+						"y": 1977,
+						"w": 61,
+						"h": 59
+					},
+					"margin": {
+						"x": 3,
+						"y": 3,
+						"w": 3,
+						"h": 5
+					}
+				},
+				{
+					"filename": "glowtube.png",
+					"region": {
+						"x": 263,
+						"y": 1451,
+						"w": 65,
+						"h": 240
+					},
+					"margin": {
+						"x": 21,
+						"y": 12,
+						"w": 42,
+						"h": 28
+					}
+				},
+				{
+					"filename": "e2 light carrier.png",
+					"region": {
+						"x": 263,
+						"y": 1693,
+						"w": 58,
+						"h": 28
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e2 destroyer.png",
+					"region": {
+						"x": 323,
+						"y": 1693,
+						"w": 44,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "glowtube2.png",
+					"region": {
+						"x": 330,
+						"y": 1451,
+						"w": 65,
+						"h": 240
+					},
+					"margin": {
+						"x": 21,
+						"y": 12,
+						"w": 42,
+						"h": 28
+					}
+				},
+				{
+					"filename": "e2 fighters.png",
+					"region": {
+						"x": 369,
+						"y": 1693,
+						"w": 27,
+						"h": 27
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e9 leviathan.png",
+					"region": {
+						"x": 397,
+						"y": 1451,
+						"w": 369,
+						"h": 206
+					},
+					"margin": {
+						"x": 20,
+						"y": 16,
+						"w": 30,
+						"h": 32
+					}
+				},
+				{
+					"filename": "e2 heavy cruiser.png",
+					"region": {
+						"x": 397,
+						"y": 1659,
+						"w": 61,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e12 destroyer.png",
+					"region": {
+						"x": 379,
+						"y": 1722,
+						"w": 278,
+						"h": 199
+					},
+					"margin": {
+						"x": 2,
+						"y": 5,
+						"w": 9,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e1 light carrier.png",
+					"region": {
+						"x": 379,
+						"y": 1923,
+						"w": 132,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e1 heavy cruiser.png",
+					"region": {
+						"x": 382,
+						"y": 1976,
+						"w": 128,
+						"h": 71
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e7 heavy cruiser.png",
+					"region": {
+						"x": 512,
+						"y": 1976,
+						"w": 128,
+						"h": 71
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e7 light carrier.png",
+					"region": {
+						"x": 513,
+						"y": 1923,
+						"w": 132,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "medfrighter.png",
+					"region": {
+						"x": 642,
+						"y": 1976,
+						"w": 82,
+						"h": 71
+					},
+					"margin": {
+						"x": 2,
+						"y": 7,
+						"w": 3,
+						"h": 14
+					}
+				},
+				{
+					"filename": "e2 scout.png",
+					"region": {
+						"x": 647,
+						"y": 1923,
+						"w": 77,
+						"h": 51
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "grad1.png",
+					"region": {
+						"x": 398,
+						"y": 1693,
+						"w": 1,
+						"h": 24
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "smallfighter0005.png",
+					"region": {
+						"x": 460,
+						"y": 1659,
+						"w": 137,
+						"h": 57
+					},
+					"margin": {
+						"x": 3,
+						"y": 19,
+						"w": 14,
+						"h": 38
+					}
+				},
+				{
+					"filename": "fighters1.png",
+					"region": {
+						"x": 401,
+						"y": 1693,
+						"w": 25,
+						"h": 22
+					},
+					"margin": {
+						"x": 51,
+						"y": 53,
+						"w": 103,
+						"h": 106
+					}
+				},
+				{
+					"filename": "scout.png",
+					"region": {
+						"x": 428,
+						"y": 1693,
+						"w": 9,
+						"h": 22
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e1 transport.png",
+					"region": {
+						"x": 599,
+						"y": 1659,
+						"w": 181,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e8 destroyer.png",
+					"region": {
+						"x": 659,
+						"y": 1708,
+						"w": 163,
+						"h": 198
+					},
+					"margin": {
+						"x": 29,
+						"y": 0,
+						"w": 35,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e12 frigate.png",
+					"region": {
+						"x": 726,
+						"y": 1908,
+						"w": 366,
+						"h": 139
+					},
+					"margin": {
+						"x": 17,
+						"y": 5,
+						"w": 31,
+						"h": 10
+					}
+				},
+				{
+					"filename": "e8 assault transport.png",
+					"region": {
+						"x": 427,
+						"y": 1007,
+						"w": 316,
+						"h": 197
+					},
+					"margin": {
+						"x": 10,
+						"y": 0,
+						"w": 25,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e4 heavy cruiser.png",
+					"region": {
+						"x": 427,
+						"y": 1206,
+						"w": 357,
+						"h": 192
+					},
+					"margin": {
+						"x": 5,
+						"y": 3,
+						"w": 7,
+						"h": 6
+					}
+				},
+				{
+					"filename": "e7 transport.png",
+					"region": {
+						"x": 427,
+						"y": 1400,
+						"w": 181,
+						"h": 47
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "smallfreighterspr.png",
+					"region": {
+						"x": 610,
+						"y": 1400,
+						"w": 56,
+						"h": 46
+					},
+					"margin": {
+						"x": 8,
+						"y": 9,
+						"w": 8,
+						"h": 18
+					}
+				},
+				{
+					"filename": "e1 scout.png",
+					"region": {
+						"x": 668,
+						"y": 1400,
+						"w": 89,
+						"h": 45
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e7 scout.png",
+					"region": {
+						"x": 759,
+						"y": 1400,
+						"w": 89,
+						"h": 45
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "asteroid1.png",
+					"region": {
+						"x": 768,
+						"y": 1447,
+						"w": 97,
+						"h": 189
+					},
+					"margin": {
+						"x": 0,
+						"y": 5,
+						"w": 0,
+						"h": 5
+					}
+				},
+				{
+					"filename": "fighters3.png",
+					"region": {
+						"x": 782,
+						"y": 1638,
+						"w": 38,
+						"h": 45
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e2 transport.png",
+					"region": {
+						"x": 822,
+						"y": 1638,
+						"w": 179,
+						"h": 43
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "alienspaceship.png",
+					"region": {
+						"x": 824,
+						"y": 1683,
+						"w": 267,
+						"h": 182
+					},
+					"margin": {
+						"x": 21,
+						"y": 59,
+						"w": 32,
+						"h": 117
+					}
+				},
+				{
+					"filename": "left_hbar.png",
+					"region": {
+						"x": 824,
+						"y": 1867,
+						"w": 150,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "right_hbar.png",
+					"region": {
+						"x": 976,
+						"y": 1867,
+						"w": 150,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "e6 dreadnought.png",
+					"region": {
+						"x": 1094,
+						"y": 1908,
+						"w": 353,
+						"h": 138
+					},
+					"margin": {
+						"x": 33,
+						"y": 5,
+						"w": 44,
+						"h": 11
+					}
+				},
+				{
+					"filename": "e4 destroyer.png",
+					"region": {
+						"x": 1449,
+						"y": 1,
+						"w": 341,
+						"h": 118
+					},
+					"margin": {
+						"x": 4,
+						"y": 4,
+						"w": 4,
+						"h": 8
+					}
+				},
+				{
+					"filename": "e8 dreadnought.png",
+					"region": {
+						"x": 1128,
+						"y": 1,
+						"w": 317,
+						"h": 153
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e5 heavy cruiser.png",
+					"region": {
+						"x": 850,
+						"y": 1,
+						"w": 275,
+						"h": 137
+					},
+					"margin": {
+						"x": 6,
+						"y": 7,
+						"w": 12,
+						"h": 14
+					}
+				},
+				{
+					"filename": "e4 frigate.png",
+					"region": {
+						"x": 850,
+						"y": 140,
+						"w": 274,
+						"h": 170
+					},
+					"margin": {
+						"x": 1,
+						"y": 0,
+						"w": 2,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e1 titan.png",
+					"region": {
+						"x": 1792,
+						"y": 1,
+						"w": 249,
+						"h": 127
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "xspr5.png",
+					"region": {
+						"x": 745,
+						"y": 1,
+						"w": 94,
+						"h": 77
+					},
+					"margin": {
+						"x": 3,
+						"y": 9,
+						"w": 14,
+						"h": 18
+					}
+				},
+				{
+					"filename": "e6 destroyer.png",
+					"region": {
+						"x": 505,
+						"y": 1,
+						"w": 236,
+						"h": 162
+					},
+					"margin": {
+						"x": 1,
+						"y": 6,
+						"w": 3,
+						"h": 12
+					}
+				},
+				{
+					"filename": "bgspeedship.png",
+					"region": {
+						"x": 743,
+						"y": 80,
+						"w": 105,
+						"h": 98
+					},
+					"margin": {
+						"x": 9,
+						"y": 11,
+						"w": 15,
+						"h": 22
+					}
+				},
+				{
+					"filename": "e3 frigate.png",
+					"region": {
+						"x": 505,
+						"y": 165,
+						"w": 232,
+						"h": 115
+					},
+					"margin": {
+						"x": 0,
+						"y": 5,
+						"w": 6,
+						"h": 10
+					}
+				},
+				{
+					"filename": "bgbattleship.png",
+					"region": {
+						"x": 739,
+						"y": 180,
+						"w": 107,
+						"h": 82
+					},
+					"margin": {
+						"x": 9,
+						"y": 19,
+						"w": 13,
+						"h": 38
+					}
+				},
+				{
+					"filename": "pipe1.png",
+					"region": {
+						"x": 786,
+						"y": 264,
+						"w": 51,
+						"h": 100
+					},
+					"margin": {
+						"x": 24,
+						"y": 0,
+						"w": 49,
+						"h": 0
+					}
+				},
+				{
+					"filename": "fighters2.png",
+					"region": {
+						"x": 745,
+						"y": 264,
+						"w": 37,
+						"h": 34
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e2 titan.png",
+					"region": {
+						"x": 505,
+						"y": 300,
+						"w": 272,
+						"h": 163
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e6 heavy cruiser.png",
+					"region": {
+						"x": 1449,
+						"y": 121,
+						"w": 327,
+						"h": 166
+					},
+					"margin": {
+						"x": 10,
+						"y": 0,
+						"w": 11,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e5 dreadnought.png",
+					"region": {
+						"x": 1778,
+						"y": 130,
+						"w": 267,
+						"h": 129
+					},
+					"margin": {
+						"x": 14,
+						"y": 11,
+						"w": 20,
+						"h": 22
+					}
+				},
+				{
+					"filename": "e11 battlecruiser.png",
+					"region": {
+						"x": 1778,
+						"y": 261,
+						"w": 267,
+						"h": 118
+					},
+					"margin": {
+						"x": 15,
+						"y": 27,
+						"w": 35,
+						"h": 54
+					}
+				},
+				{
+					"filename": "e9 destroyer.png",
+					"region": {
+						"x": 1449,
+						"y": 289,
+						"w": 326,
+						"h": 161
+					},
+					"margin": {
+						"x": 6,
+						"y": 10,
+						"w": 10,
+						"h": 20
+					}
+				},
+				{
+					"filename": "e3 destroyer.png",
+					"region": {
+						"x": 1128,
+						"y": 156,
+						"w": 313,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 19,
+						"w": 2,
+						"h": 38
+					}
+				},
+				{
+					"filename": "e10 dreadnought.png",
+					"region": {
+						"x": 1777,
+						"y": 381,
+						"w": 261,
+						"h": 128
+					},
+					"margin": {
+						"x": 14,
+						"y": 17,
+						"w": 25,
+						"h": 34
+					}
+				},
+				{
+					"filename": "topdownfighter.png",
+					"region": {
+						"x": 1449,
+						"y": 452,
+						"w": 326,
+						"h": 145
+					},
+					"margin": {
+						"x": 6,
+						"y": 3,
+						"w": 12,
+						"h": 6
+					}
+				},
+				{
+					"filename": "e11 destroyer.png",
+					"region": {
+						"x": 1777,
+						"y": 511,
+						"w": 260,
+						"h": 110
+					},
+					"margin": {
+						"x": 15,
+						"y": 31,
+						"w": 42,
+						"h": 62
+					}
+				},
+				{
+					"filename": "e9 frigate.png",
+					"region": {
+						"x": 1128,
+						"y": 286,
+						"w": 300,
+						"h": 165
+					},
+					"margin": {
+						"x": 16,
+						"y": 8,
+						"w": 36,
+						"h": 16
+					}
+				},
+				{
+					"filename": "fighterspr1.png",
+					"region": {
+						"x": 839,
+						"y": 312,
+						"w": 282,
+						"h": 166
+					},
+					"margin": {
+						"x": 23,
+						"y": 6,
+						"w": 35,
+						"h": 12
+					}
+				},
+				{
+					"filename": "pipe3.png",
+					"region": {
+						"x": 786,
+						"y": 366,
+						"w": 51,
+						"h": 100
+					},
+					"margin": {
+						"x": 24,
+						"y": 0,
+						"w": 49,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e1 fighters.png",
+					"region": {
+						"x": 786,
+						"y": 468,
+						"w": 47,
+						"h": 77
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "aliensprite.png",
+					"region": {
+						"x": 485,
+						"y": 505,
+						"w": 291,
+						"h": 172
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 11,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e2 assault carrier.png",
+					"region": {
+						"x": 505,
+						"y": 465,
+						"w": 80,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "aliensprite2.png",
+					"region": {
+						"x": 1128,
+						"y": 453,
+						"w": 291,
+						"h": 170
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 11,
+						"h": 2
+					}
+				},
+				{
+					"filename": "e9 dreadnought.png",
+					"region": {
+						"x": 850,
+						"y": 480,
+						"w": 271,
+						"h": 120
+					},
+					"margin": {
+						"x": 8,
+						"y": 8,
+						"w": 16,
+						"h": 16
+					}
+				},
+				{
+					"filename": "heavyfreighter.png",
+					"region": {
+						"x": 1003,
+						"y": 602,
+						"w": 117,
+						"h": 116
+					},
+					"margin": {
+						"x": 3,
+						"y": 2,
+						"w": 3,
+						"h": 4
+					}
+				},
+				{
+					"filename": "e8 battlecruiser.png",
+					"region": {
+						"x": 850,
+						"y": 602,
+						"w": 148,
+						"h": 137
+					},
+					"margin": {
+						"x": 3,
+						"y": 11,
+						"w": 11,
+						"h": 22
+					}
+				},
+				{
+					"filename": "titan.png",
+					"region": {
+						"x": 786,
+						"y": 547,
+						"w": 46,
+						"h": 128
+					},
+					"margin": {
+						"x": 41,
+						"y": 0,
+						"w": 82,
+						"h": 0
+					}
+				},
+				{
+					"filename": "pipe2.png",
+					"region": {
+						"x": 786,
+						"y": 677,
+						"w": 46,
+						"h": 100
+					},
+					"margin": {
+						"x": 27,
+						"y": 0,
+						"w": 54,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e12 battlecruiser.png",
+					"region": {
+						"x": 485,
+						"y": 679,
+						"w": 281,
+						"h": 138
+					},
+					"margin": {
+						"x": 1,
+						"y": 0,
+						"w": 1,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e8 heavy cruiser.png",
+					"region": {
+						"x": 485,
+						"y": 819,
+						"w": 172,
+						"h": 182
+					},
+					"margin": {
+						"x": 9,
+						"y": 8,
+						"w": 26,
+						"h": 16
+					}
+				},
+				{
+					"filename": "e6 frigate.png",
+					"region": {
+						"x": 659,
+						"y": 819,
+						"w": 219,
+						"h": 170
+					},
+					"margin": {
+						"x": 16,
+						"y": 2,
+						"w": 20,
+						"h": 4
+					}
+				},
+				{
+					"filename": "e1 dreadnought.png",
+					"region": {
+						"x": 834,
+						"y": 741,
+						"w": 164,
+						"h": 76
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "ospaceship-main.png",
+					"region": {
+						"x": 745,
+						"y": 991,
+						"w": 218,
+						"h": 164
+					},
+					"margin": {
+						"x": 12,
+						"y": 7,
+						"w": 19,
+						"h": 14
+					}
+				},
+				{
+					"filename": "e2 dreadnought.png",
+					"region": {
+						"x": 745,
+						"y": 1157,
+						"w": 82,
+						"h": 42
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "spacestation.png",
+					"region": {
+						"x": 880,
+						"y": 819,
+						"w": 163,
+						"h": 160
+					},
+					"margin": {
+						"x": 3,
+						"y": 9,
+						"w": 6,
+						"h": 9
+					}
+				},
+				{
+					"filename": "e2 strike carrier.png",
+					"region": {
+						"x": 1000,
+						"y": 720,
+						"w": 183,
+						"h": 95
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e10 battlecruiser.png",
+					"region": {
+						"x": 1122,
+						"y": 625,
+						"w": 184,
+						"h": 88
+					},
+					"margin": {
+						"x": 3,
+						"y": 2,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "e12 leviathan.png",
+					"region": {
+						"x": 786,
+						"y": 1201,
+						"w": 226,
+						"h": 157
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 12,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e5 frigate.png",
+					"region": {
+						"x": 850,
+						"y": 1360,
+						"w": 205,
+						"h": 85
+					},
+					"margin": {
+						"x": 0,
+						"y": 13,
+						"w": 5,
+						"h": 26
+					}
+				},
+				{
+					"filename": "e12 dreadnought.png",
+					"region": {
+						"x": 867,
+						"y": 1447,
+						"w": 203,
+						"h": 138
+					},
+					"margin": {
+						"x": 4,
+						"y": 12,
+						"w": 13,
+						"h": 24
+					}
+				},
+				{
+					"filename": "e1 assault carrier.png",
+					"region": {
+						"x": 1003,
+						"y": 1587,
+						"w": 172,
+						"h": 83
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e6 super dreadnought.png",
+					"region": {
+						"x": 1093,
+						"y": 1672,
+						"w": 175,
+						"h": 137
+					},
+					"margin": {
+						"x": 10,
+						"y": 1,
+						"w": 15,
+						"h": 2
+					}
+				},
+				{
+					"filename": "e7 assault carrier.png",
+					"region": {
+						"x": 1128,
+						"y": 1811,
+						"w": 172,
+						"h": 83
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e7 titan.png",
+					"region": {
+						"x": 1449,
+						"y": 599,
+						"w": 249,
+						"h": 127
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e11 frigate.png",
+					"region": {
+						"x": 1270,
+						"y": 715,
+						"w": 176,
+						"h": 107
+					},
+					"margin": {
+						"x": 5,
+						"y": 3,
+						"w": 12,
+						"h": 6
+					}
+				},
+				{
+					"filename": "e2 super dreadnought.png",
+					"region": {
+						"x": 1057,
+						"y": 817,
+						"w": 209,
+						"h": 103
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "medfighter.png",
+					"region": {
+						"x": 1185,
+						"y": 715,
+						"w": 76,
+						"h": 73
+					},
+					"margin": {
+						"x": 4,
+						"y": 6,
+						"w": 9,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e7 fighters.png",
+					"region": {
+						"x": 1308,
+						"y": 625,
+						"w": 46,
+						"h": 78
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 1,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e11 dreadnought.png",
+					"region": {
+						"x": 965,
+						"y": 981,
+						"w": 230,
+						"h": 132
+					},
+					"margin": {
+						"x": 12,
+						"y": 16,
+						"w": 21,
+						"h": 32
+					}
+				},
+				{
+					"filename": "e1 strike carrier.png",
+					"region": {
+						"x": 965,
+						"y": 1115,
+						"w": 174,
+						"h": 77
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e12 assault transport.png",
+					"region": {
+						"x": 1014,
+						"y": 1194,
+						"w": 230,
+						"h": 131
+					},
+					"margin": {
+						"x": 7,
+						"y": 8,
+						"w": 18,
+						"h": 16
+					}
+				},
+				{
+					"filename": "e7 strike carrier.png",
+					"region": {
+						"x": 1141,
+						"y": 1115,
+						"w": 174,
+						"h": 77
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e10 destroyer.png",
+					"region": {
+						"x": 1057,
+						"y": 1327,
+						"w": 194,
+						"h": 114
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 7,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e3 dreadnought.png",
+					"region": {
+						"x": 1246,
+						"y": 1194,
+						"w": 208,
+						"h": 125
+					},
+					"margin": {
+						"x": 15,
+						"y": 0,
+						"w": 30,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e10 frigate.png",
+					"region": {
+						"x": 1072,
+						"y": 1443,
+						"w": 247,
+						"h": 122
+					},
+					"margin": {
+						"x": 0,
+						"y": 9,
+						"w": 0,
+						"h": 18
+					}
+				},
+				{
+					"filename": "e1 super dreadnought.png",
+					"region": {
+						"x": 1177,
+						"y": 1567,
+						"w": 190,
+						"h": 102
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e8 leaviathan.png",
+					"region": {
+						"x": 1253,
+						"y": 1321,
+						"w": 117,
+						"h": 113
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 9,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e5 destroyer.png",
+					"region": {
+						"x": 1321,
+						"y": 1436,
+						"w": 200,
+						"h": 111
+					},
+					"margin": {
+						"x": 6,
+						"y": 0,
+						"w": 10,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e12 heavy cruiser.png",
+					"region": {
+						"x": 1372,
+						"y": 1321,
+						"w": 170,
+						"h": 111
+					},
+					"margin": {
+						"x": 5,
+						"y": 13,
+						"w": 13,
+						"h": 26
+					}
+				},
+				{
+					"filename": "e3 heavy cruiser.png",
+					"region": {
+						"x": 1270,
+						"y": 1671,
+						"w": 183,
+						"h": 108
+					},
+					"margin": {
+						"x": 15,
+						"y": 3,
+						"w": 17,
+						"h": 6
+					}
+				},
+				{
+					"filename": "spaceshipspr.png",
+					"region": {
+						"x": 1369,
+						"y": 1549,
+						"w": 170,
+						"h": 106
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 2,
+						"h": 2
+					}
+				},
+				{
+					"filename": "e6 assault transport.png",
+					"region": {
+						"x": 1523,
+						"y": 1434,
+						"w": 242,
+						"h": 104
+					},
+					"margin": {
+						"x": 1,
+						"y": 6,
+						"w": 14,
+						"h": 12
+					}
+				},
+				{
+					"filename": "e7 super dreadnought.png",
+					"region": {
+						"x": 1302,
+						"y": 1781,
+						"w": 190,
+						"h": 102
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "e8 frigate.png",
+					"region": {
+						"x": 1455,
+						"y": 1657,
+						"w": 209,
+						"h": 100
+					},
+					"margin": {
+						"x": 4,
+						"y": 27,
+						"w": 12,
+						"h": 54
+					}
+				},
+				{
+					"filename": "e7 dreadnought.png",
+					"region": {
+						"x": 1541,
+						"y": 1540,
+						"w": 164,
+						"h": 76
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:93316359dfa1789d9eda85495d7287ee:d818e2a25b342ebbc31e971e0956dde4:3c5b343f998632af77343ff300b466ca$"
+	}
+}

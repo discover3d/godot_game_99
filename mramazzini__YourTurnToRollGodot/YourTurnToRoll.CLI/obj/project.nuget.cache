@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Z8JCSXpqJguvuI3STexDvwb6K5VGS9ZMUoqNaa7EXilmgb9TUS/iQ/bL2dk152N/flEO/dSqqgLfSKDWE0KUw==",
+  "success": true,
+  "projectFilePath": "/home/max/repo/YourTurnToRoll/YourTurnToRoll.CLI/YourTurnToRoll.CLI.csproj",
+  "expectedPackageFiles": [
+    "/home/max/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.0-preview.1.25080.5/microsoft.extensions.dependencyinjection.10.0.0-preview.1.25080.5.nupkg.sha512",
+    "/home/max/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0-preview.1.25080.5/microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.1.25080.5.nupkg.sha512",
+    "/home/max/.nuget/packages/spectre.console/0.49.2-preview.0.76/spectre.console.0.49.2-preview.0.76.nupkg.sha512",
+    "/home/max/.nuget/packages/udun.fastnoiselite/1.0.1/udun.fastnoiselite.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

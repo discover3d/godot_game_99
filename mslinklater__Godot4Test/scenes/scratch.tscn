@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://kr8vdl4nfgd7"]
+
+[ext_resource type="Material" uid="uid://b8wwkg77dq6c2" path="res://materials/simple.tres" id="1_qa5t3"]
+[ext_resource type="PackedScene" path="res://gameobjects/free_camera.tscn" id="2_kh037"]
+[ext_resource type="PackedScene" uid="uid://cti2rje775ls8" path="res://scenes/UI/debug_ui.tscn" id="3_6kty1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1jcdy"]
+size = Vector3(100, 1, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ta44v"]
+size = Vector3(100, 1, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3jkm3"]
+
+[node name="ScratchRoot" type="Node3D"]
+
+[node name="Floor" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("BoxShape3D_1jcdy")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor/CollisionShape3D"]
+mesh = SubResource("BoxMesh_ta44v")
+surface_material_override/0 = ExtResource("1_qa5t3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.41172, 0)
+mesh = SubResource("BoxMesh_3jkm3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.67586, -0.607486, 0.417342, 0, 0.566248, 0.824235, -0.73703, 0.557068, -0.382705, 0, 4.04739, 0)
+shadow_enabled = true
+
+[node name="DebugCamera" parent="." instance=ExtResource("2_kh037")]
+accel = 0.5
+
+[node name="DebugUIRoot" parent="." instance=ExtResource("3_6kty1")]
+offset_left = 788.812
+offset_top = -89.8333
+offset_right = 788.812
+offset_bottom = -89.8333

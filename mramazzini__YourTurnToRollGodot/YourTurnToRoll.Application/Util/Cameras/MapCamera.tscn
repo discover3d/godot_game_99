@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bmugiponaprk"]
+
+[ext_resource type="Script" path="res://Util/Cameras/MapCamera.cs" id="1_ml04q"]
+
+[node name="MapCamera" type="Camera2D"]
+script = ExtResource("1_ml04q")

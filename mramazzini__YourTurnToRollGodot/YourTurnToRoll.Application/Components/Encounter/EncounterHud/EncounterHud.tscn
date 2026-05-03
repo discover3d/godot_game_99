@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxtjvqrvisiow"]
+
+[ext_resource type="Script" path="res://Components/Encounter/EncounterHud/EncounterHud.cs" id="1_urbvc"]
+[ext_resource type="PackedScene" uid="uid://ch527d21qlgw3" path="res://Components/Encounter/Initiative/Initiative.tscn" id="2_2as67"]
+[ext_resource type="PackedScene" uid="uid://ct4nohhgebn3a" path="res://Components/Encounter/ActionMenu/ActionMenu.tscn" id="3_jvnyi"]
+
+[node name="EncounterHud" type="CanvasLayer"]
+script = ExtResource("1_urbvc")
+
+[node name="Initiative" parent="." instance=ExtResource("2_2as67")]
+offset_right = 200.0
+offset_bottom = 200.0
+
+[node name="ActionMenu" parent="." instance=ExtResource("3_jvnyi")]

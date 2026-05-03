@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://c8yk5l75e6qx7"]
+
+[ext_resource type="Script" path="res://Creatures/Character/Character.cs" id="1_6mamv"]
+[ext_resource type="SpriteFrames" uid="uid://te1b7x1evis3" path="res://Resources/Animations/Character/Gladiator.tres" id="1_22nlj"]
+
+[node name="Character" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_22nlj")
+animation = &"idle"
+offset = Vector2(2, -16)
+script = ExtResource("1_6mamv")

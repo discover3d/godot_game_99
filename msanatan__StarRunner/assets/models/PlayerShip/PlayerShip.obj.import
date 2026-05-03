@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://48e7m6osx024"
+path="res://.godot/imported/PlayerShip.obj-7dd0f59e629c3c4bd4bc1117f546d04c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/PlayerShip.obj-7dd0f59e629c3c4bd4bc1117f546d04c.mesh"]
+
+source_file="res://assets/models/PlayerShip/PlayerShip.obj"
+dest_files=["res://.godot/imported/PlayerShip.obj-7dd0f59e629c3c4bd4bc1117f546d04c.mesh", "res://.godot/imported/PlayerShip.obj-7dd0f59e629c3c4bd4bc1117f546d04c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

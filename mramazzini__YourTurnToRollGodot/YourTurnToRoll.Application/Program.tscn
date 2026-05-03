@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://df5i7j7t63h8h"]
+
+[ext_resource type="Script" path="res://Program.cs" id="1_csps6"]
+[ext_resource type="PackedScene" uid="uid://ubwcrl0nbumy" path="res://Listeners/MenuListener/MenuListener.tscn" id="2_nsf3a"]
+[ext_resource type="PackedScene" uid="uid://eo11ojqt15oh" path="res://Controller/SceneController/SceneController.tscn" id="3_duicv"]
+[ext_resource type="PackedScene" uid="uid://d2qnjsogn0lg7" path="res://Controller/HUDController/HUDController.tscn" id="4_mg58w"]
+[ext_resource type="Texture2D" uid="uid://bqrvvcvueqisb" path="res://Assets/UI/taran.png" id="5_pmjlt"]
+
+[node name="Root" type="Node"]
+script = ExtResource("1_csps6")
+metadata/_edit_vertical_guides_ = [-1118.0]
+
+[node name="Listeners" type="Node" parent="."]
+
+[node name="MenuListener" parent="Listeners" node_paths=PackedStringArray("SceneController") instance=ExtResource("2_nsf3a")]
+SceneController = NodePath("../../Controllers/SceneController")
+
+[node name="Controllers" type="Node" parent="."]
+
+[node name="SceneController" parent="Controllers" node_paths=PackedStringArray("GameRoot") instance=ExtResource("3_duicv")]
+GameRoot = NodePath("../../Game")
+
+[node name="HudController" parent="Controllers" node_paths=PackedStringArray("HudRoot") instance=ExtResource("4_mg58w")]
+HudRoot = NodePath("../../HUD")
+
+[node name="Taran" type="Sprite2D" parent="."]
+position = Vector2(958.25, 538.75)
+scale = Vector2(3.22681, 2.4884)
+texture = ExtResource("5_pmjlt")
+
+[node name="HUD" type="Node" parent="."]
+
+[node name="Game" type="Node" parent="."]

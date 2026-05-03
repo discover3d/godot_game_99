@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3 uid="uid://ch527d21qlgw3"]
+
+[ext_resource type="Theme" uid="uid://cq8aavlwmfvxj" path="res://Resources/Themes/Wood.tres" id="1_vyccf"]
+[ext_resource type="Script" path="res://Components/Encounter/Initiative/Initiative.cs" id="2_ij3pc"]
+[ext_resource type="StyleBox" uid="uid://cfw2heueayiyc" path="res://Resources/Textures/WoodOpenPanel.tres" id="3_5rab5"]
+[ext_resource type="FontFile" uid="uid://cjcdh3bdlgx32" path="res://Resources/Fonts/WoodDark.fnt" id="4_ugcfa"]
+
+[node name="Initiative" type="PanelContainer" node_paths=PackedStringArray("Content")]
+custom_minimum_size = Vector2(160, 160)
+offset_right = 16.0
+offset_bottom = 16.0
+theme = ExtResource("1_vyccf")
+script = ExtResource("2_ij3pc")
+Content = NodePath("MarginContainer/VBoxContainer/InitiativeList")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3_5rab5")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Initiative
+-----"
+horizontal_alignment = 1
+
+[node name="InitiativeList" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_ugcfa")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+autowrap_mode = 3

@@ -1,0 +1,87 @@
+[gd_resource type="SpriteFrames" load_steps=13 format=3 uid="uid://cx5s7l0ovyr1l"]
+
+[ext_resource type="Texture2D" uid="uid://co3fk2w3qndkf" path="res://Assets/Creatures/Worg/Boar_Idle.png" id="1_o16rn"]
+[ext_resource type="Texture2D" uid="uid://c77y30se8x8lg" path="res://Assets/Creatures/Worg/Boar_Move.png" id="2_qwrqt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nsuxy"]
+atlas = ExtResource("1_o16rn")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tttev"]
+atlas = ExtResource("1_o16rn")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o7i4d"]
+atlas = ExtResource("1_o16rn")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6soy"]
+atlas = ExtResource("1_o16rn")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2c3om"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnefb"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1523x"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43ser"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1si67"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ui522"]
+atlas = ExtResource("2_qwrqt")
+region = Rect2(640, 0, 128, 128)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nsuxy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tttev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o7i4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6soy")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2c3om")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnefb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1523x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43ser")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1si67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ui522")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]

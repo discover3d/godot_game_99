@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=3 uid="uid://dm61jborya5so"]
+
+[ext_resource type="Theme" uid="uid://cq8aavlwmfvxj" path="res://Resources/Themes/Wood.tres" id="1_31nui"]
+[ext_resource type="Script" path="res://Components/PanelSelector/PanelSelector.cs" id="1_wifws"]
+[ext_resource type="StyleBox" uid="uid://cfw2heueayiyc" path="res://Resources/Textures/WoodOpenPanel.tres" id="3_at55i"]
+
+[node name="PanelSelector" type="PanelContainer" node_paths=PackedStringArray("Title", "InfoContainer", "SelectButton")]
+custom_minimum_size = Vector2(250, 300)
+anchors_preset = -1
+anchor_right = 0.217
+anchor_bottom = 0.46
+offset_right = -16.64
+offset_bottom = -148.8
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_31nui")
+script = ExtResource("1_wifws")
+Title = NodePath("MarginContainer/PanelContainer/VBoxContainer/CenterContainer/Title")
+InfoContainer = NodePath("MarginContainer/PanelContainer/VBoxContainer/InfoContainer")
+SelectButton = NodePath("MarginContainer/PanelContainer/VBoxContainer/SelectButton")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("3_at55i")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="Title" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer/CenterContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "111"
+
+[node name="InfoContainer" type="VBoxContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(320, 100)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+text = "Lorem Ipsum "
+
+[node name="Label2" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+text = "Lorem Ipsumasd asdas"
+autowrap_mode = 3
+
+[node name="SelectButton" type="Button" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+text = "Select"

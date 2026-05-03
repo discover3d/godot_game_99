@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhv1kjxnfhs0t"]
+
+[ext_resource type="Script" path="res://Creatures/Goblin/Goblin.cs" id="1_datj2"]
+[ext_resource type="SpriteFrames" uid="uid://bsbci5vc1vgib" path="res://Resources/Animations/Goblin.tres" id="1_jbck1"]
+
+[node name="Goblin" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_jbck1")
+animation = &"idle"
+script = ExtResource("1_datj2")

@@ -1,0 +1,40 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Scenes/Bird.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/DynamicBackgroundEasy.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scripts/Main.gd" type="Script" id=3]
+[ext_resource path="res://Scenes/ArrowProjectile.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Scenes/HUD.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Scenes/FireProjectile.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Scenes/BranchProjectile.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Scenes/StoneProjectile.tscn" type="PackedScene" id=8]
+[ext_resource path="res://Scenes/KillerBranchProjectile.tscn" type="PackedScene" id=9]
+
+[node name="Main" type="Node2D"]
+script = ExtResource( 3 )
+easy_background_scene = ExtResource( 2 )
+arrow_projectile_scene = ExtResource( 4 )
+branch_projectile_scene = ExtResource( 7 )
+stone_projectile_scene = ExtResource( 8 )
+fire_projectile_scene = ExtResource( 6 )
+killer_branch_scene = ExtResource( 9 )
+
+[node name="DynamicBackgroundEasy" parent="." instance=ExtResource( 2 )]
+
+[node name="Bird" parent="." instance=ExtResource( 1 )]
+position = Vector2( 81, 339 )
+
+[node name="ProjectileTimer" type="Timer" parent="."]
+
+[node name="HUD" parent="." instance=ExtResource( 5 )]
+
+[node name="FireProjectileTimer" type="Timer" parent="."]
+wait_time = 0.4
+
+[connection signal="first_death" from="." to="Bird" method="_on_first_death"]
+[connection signal="add_background" from="DynamicBackgroundEasy" to="Bird" method="_on_DynamicBackgroundEasy_add_background"]
+[connection signal="hit" from="Bird" to="." method="_on_Bird_hit"]
+[connection signal="new_background_point_reached" from="Bird" to="." method="_on_Bird_new_background_point_reached"]
+[connection signal="timeout" from="ProjectileTimer" to="." method="_on_ProjectileTimer_timeout"]
+[connection signal="start_game" from="HUD" to="." method="new_game"]
+[connection signal="timeout" from="FireProjectileTimer" to="." method="fire_phoenix_projectile"]

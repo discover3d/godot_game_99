@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvixfu2d26n3s"]
+
+[ext_resource type="Script" path="res://elements/targets/target/target.gd" id="1_j4gko"]
+[ext_resource type="Texture2D" uid="uid://cy61tdinvfpay" path="res://assets/target1.png" id="1_nfh4a"]
+[ext_resource type="PackedScene" uid="uid://chcjs0gow48cb" path="res://elements/apple/apple.tscn" id="3_elv14"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1et4x"]
+radius = 120.0
+
+[node name="Target" type="CharacterBody2D"]
+collision_layer = 5
+collision_mask = 2
+script = ExtResource("1_j4gko")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_nfh4a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1et4x")
+
+[node name="ItemsContainer" type="Node2D" parent="."]
+show_behind_parent = true
+
+[node name="Apple" parent="ItemsContainer" instance=ExtResource("3_elv14")]
+position = Vector2(0, 180)

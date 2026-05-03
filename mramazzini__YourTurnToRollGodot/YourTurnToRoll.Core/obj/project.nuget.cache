@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jlrLI0fLys4=",
+  "success": true,
+  "projectFilePath": "/home/max/repo/YourTurnToRoll/YourTurnToRoll.Core/YourTurnToRoll.Core.csproj",
+  "expectedPackageFiles": [
+    "/home/max/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

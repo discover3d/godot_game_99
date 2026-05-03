@@ -1,0 +1,44 @@
+Hex Kit Instructions:
+Extract the zip file whereever you want it. Load Hex Kit and select 'Import Tiles' from the File menu. Select the Pixel Tileset folder. Do not adjust the tile settings, simply click 'Save' on the import tool without adjusting the tiles. The tiles may look like they're outside of the import boundry, but that is because the hex tiles have objects that poke over the hex edge.
+
+
+Import Settings Outside of Hex Kit: 
+These tiles were created to be visually appealing- as such, some tiles have objects sticking out of their respective hex (like towering mountains!). The images are saved as 96x96 pixels, but should be treated as 84x96 pixel images for the sake of hex sizing.
+
+Size: 84x96 pixels
+Hex Alignment: Horizontal
+Tile Side Length: 48 pixels
+Render Order: Right down
+Offset: None (These are perfectly aligned pixel hexes)
+
+
+TERMS OF USE:  By purchasing Pixel Hex Tileset, you agree to the following terms:
+
+You may stream or create videos using these art assets on platforms like Twitch.tv or YouTube.com, even if you make money from that content. These art assets can not be used for any other commercial purposes or any other incoming or money generating activity without the express consent of Zeshio Illustration.
+
+The art assets can not be distributed individually, as single tiles, or as an art asset in any capacity other than a completed map or work.
+Derivative or modified versions of this artwork may not be distributed individually, as single tiles, or as an art asset in any capacity other than a completed map or work.
+
+Pixel Hex Tileset 2 and all included artwork is Copyright 2021 Zeshio Illustration.
+
+If you are interested in using these assets for commercial purposes, please send inquiries to zeshio.zworld@gmail.com. Please note you should live in the United States, be over 18 years of age, and be willing to sign a legal contract. Two year commercial contracts for a specific product category start at $500.
+
+CREDITS:
+A big thank you to ttrpg folks who use hex maps and my pixel art specifically! The OSR/Sword Dream community, QuestingBeast, itch.io folks, and others have helped me start a small art business focused on ttrpg content because of the success of my first pack.
+
+A BIG THANK YOU TO MY PATRONS AS OF NOVEMBER, 2020:
+Alexander Graefe
+Bradley Gardner
+Chris Mangum
+Cigeus
+Depressed Puppy
+Dylan Hill
+Lane
+LND
+Luke Magnan
+Malcom Wilson
+
+You can find my content on:
+zeshio.itch.io
+patreon.com/zeshio
+twitter.com/zeshio

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://irbieno1obbn"]
+
+[ext_resource type="PackedScene" uid="uid://bqxcj66nerqf4" path="res://scenes/player.tscn" id="1_1lwlc"]
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_r373j"]
+
+[sub_resource type="Environment" id="Environment_k04a7"]
+background_mode = 1
+background_color = Color(0.12549, 0.129412, 0.247059, 1)
+
+[node name="Game" type="Node3D"]
+script = ExtResource("1_r373j")
+
+[node name="Player" parent="." instance=ExtResource("1_1lwlc")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.383022, 0.321394, 0, 0.642788, 0.766044, -0.5, -0.663414, 0.55667, 0, 3, 0)
+light_energy = 2.0
+shadow_enabled = true
+shadow_opacity = 0.0
+
+[node name="CameraPivot" type="Marker3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+environment = SubResource("Environment_k04a7")
+
+[node name="LaserContainer" type="Node" parent="."]
+
+[connection signal="player_shoot" from="Player" to="." method="_on_player_player_shoot"]

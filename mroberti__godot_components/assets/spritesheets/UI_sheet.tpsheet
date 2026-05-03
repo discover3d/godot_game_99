@@ -1,0 +1,1083 @@
+{
+	"textures": [
+		{
+			"image": "UI_sheet-0.png",
+			"size": {
+				"w": 2048,
+				"h": 2048
+			},
+			"sprites": [
+				{
+					"filename": "big_frame.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 1040,
+						"h": 1018
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "hexBackground1.png",
+					"region": {
+						"x": 1,
+						"y": 1021,
+						"w": 1024,
+						"h": 1024
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "shipPanel.png",
+					"region": {
+						"x": 1027,
+						"y": 1021,
+						"w": 427,
+						"h": 526
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "titleText.png",
+					"region": {
+						"x": 1027,
+						"y": 1549,
+						"w": 509,
+						"h": 239
+					},
+					"margin": {
+						"x": 0,
+						"y": 6,
+						"w": 0,
+						"h": 6
+					}
+				},
+				{
+					"filename": "gui_beam_256.png",
+					"region": {
+						"x": 1027,
+						"y": 1790,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_lrotate_256.png",
+					"region": {
+						"x": 1285,
+						"y": 1790,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_missiles_256.png",
+					"region": {
+						"x": 1538,
+						"y": 1,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_beam_64.png",
+					"region": {
+						"x": 1456,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_lrotate_64.png",
+					"region": {
+						"x": 1456,
+						"y": 67,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_missiles_64.png",
+					"region": {
+						"x": 1456,
+						"y": 133,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_move_64.png",
+					"region": {
+						"x": 1456,
+						"y": 199,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_move_256.png",
+					"region": {
+						"x": 1043,
+						"y": 1,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "1lrotate_128.png",
+					"region": {
+						"x": 1301,
+						"y": 1,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_lrotate_128.png",
+					"region": {
+						"x": 1301,
+						"y": 1,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "2move_128.png",
+					"region": {
+						"x": 1301,
+						"y": 131,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_move_128.png",
+					"region": {
+						"x": 1301,
+						"y": 131,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_rrotate_256.png",
+					"region": {
+						"x": 1043,
+						"y": 259,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "3rrotate_128.png",
+					"region": {
+						"x": 1301,
+						"y": 261,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_rrotate_128.png",
+					"region": {
+						"x": 1301,
+						"y": 261,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_target_256.png",
+					"region": {
+						"x": 1431,
+						"y": 265,
+						"w": 256,
+						"h": 256
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "4beam_128.png",
+					"region": {
+						"x": 1301,
+						"y": 391,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_beam_128.png",
+					"region": {
+						"x": 1301,
+						"y": 391,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "planet4.png",
+					"region": {
+						"x": 1043,
+						"y": 517,
+						"w": 239,
+						"h": 239
+					},
+					"margin": {
+						"x": 9,
+						"y": 9,
+						"w": 17,
+						"h": 17
+					}
+				},
+				{
+					"filename": "terran.png",
+					"region": {
+						"x": 1043,
+						"y": 517,
+						"w": 239,
+						"h": 239
+					},
+					"margin": {
+						"x": 9,
+						"y": 9,
+						"w": 17,
+						"h": 17
+					}
+				},
+				{
+					"filename": "5missiles_128.png",
+					"region": {
+						"x": 1284,
+						"y": 521,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_missiles_128.png",
+					"region": {
+						"x": 1284,
+						"y": 521,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "barren.PNG",
+					"region": {
+						"x": 1043,
+						"y": 758,
+						"w": 238,
+						"h": 234
+					},
+					"margin": {
+						"x": 10,
+						"y": 9,
+						"w": 18,
+						"h": 22
+					}
+				},
+				{
+					"filename": "planet1.png",
+					"region": {
+						"x": 1043,
+						"y": 758,
+						"w": 238,
+						"h": 234
+					},
+					"margin": {
+						"x": 10,
+						"y": 9,
+						"w": 18,
+						"h": 22
+					}
+				},
+				{
+					"filename": "hostile.PNG",
+					"region": {
+						"x": 1283,
+						"y": 758,
+						"w": 232,
+						"h": 234
+					},
+					"margin": {
+						"x": 10,
+						"y": 10,
+						"w": 24,
+						"h": 22
+					}
+				},
+				{
+					"filename": "planet2.png",
+					"region": {
+						"x": 1283,
+						"y": 758,
+						"w": 232,
+						"h": 234
+					},
+					"margin": {
+						"x": 10,
+						"y": 10,
+						"w": 24,
+						"h": 22
+					}
+				},
+				{
+					"filename": "buttonNormal.png",
+					"region": {
+						"x": 1284,
+						"y": 651,
+						"w": 260,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "buttonNormal2.png",
+					"region": {
+						"x": 1284,
+						"y": 690,
+						"w": 260,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "reticle2.png",
+					"region": {
+						"x": 1414,
+						"y": 523,
+						"w": 123,
+						"h": 121
+					},
+					"margin": {
+						"x": 3,
+						"y": 3,
+						"w": 5,
+						"h": 7
+					}
+				},
+				{
+					"filename": "reticle3.png",
+					"region": {
+						"x": 1539,
+						"y": 523,
+						"w": 123,
+						"h": 121
+					},
+					"margin": {
+						"x": 3,
+						"y": 3,
+						"w": 5,
+						"h": 7
+					}
+				},
+				{
+					"filename": "minimal.PNG",
+					"region": {
+						"x": 1456,
+						"y": 994,
+						"w": 228,
+						"h": 230
+					},
+					"margin": {
+						"x": 12,
+						"y": 12,
+						"w": 28,
+						"h": 26
+					}
+				},
+				{
+					"filename": "planet3.png",
+					"region": {
+						"x": 1456,
+						"y": 994,
+						"w": 228,
+						"h": 230
+					},
+					"margin": {
+						"x": 12,
+						"y": 12,
+						"w": 28,
+						"h": 26
+					}
+				},
+				{
+					"filename": "Button_bg.png",
+					"region": {
+						"x": 1517,
+						"y": 729,
+						"w": 190,
+						"h": 191
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "buttonOver.png",
+					"region": {
+						"x": 1517,
+						"y": 922,
+						"w": 260,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "flag9.jpg",
+					"region": {
+						"x": 1517,
+						"y": 961,
+						"w": 60,
+						"h": 30
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "buttonOver2.png",
+					"region": {
+						"x": 1546,
+						"y": 646,
+						"w": 260,
+						"h": 37
+					},
+					"margin": {
+						"x": 0,
+						"y": 1,
+						"w": 0,
+						"h": 1
+					}
+				},
+				{
+					"filename": "button3_hover.png",
+					"region": {
+						"x": 1546,
+						"y": 685,
+						"w": 107,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button3_off.png",
+					"region": {
+						"x": 1655,
+						"y": 685,
+						"w": 107,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button3_on.png",
+					"region": {
+						"x": 1664,
+						"y": 523,
+						"w": 107,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_rrotate_64.png",
+					"region": {
+						"x": 1664,
+						"y": 564,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_target_64.png",
+					"region": {
+						"x": 1730,
+						"y": 564,
+						"w": 64,
+						"h": 64
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "6target_128.png",
+					"region": {
+						"x": 1709,
+						"y": 726,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "gui_target_128.png",
+					"region": {
+						"x": 1709,
+						"y": 726,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button1_hover.png",
+					"region": {
+						"x": 1764,
+						"y": 685,
+						"w": 107,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button1_off.png",
+					"region": {
+						"x": 1709,
+						"y": 856,
+						"w": 107,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "reticle.png",
+					"region": {
+						"x": 1773,
+						"y": 259,
+						"w": 128,
+						"h": 128
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag8.jpg",
+					"region": {
+						"x": 1689,
+						"y": 259,
+						"w": 61,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag12.jpg",
+					"region": {
+						"x": 1689,
+						"y": 311,
+						"w": 60,
+						"h": 49
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag4.jpg",
+					"region": {
+						"x": 1689,
+						"y": 362,
+						"w": 58,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button1_on.png",
+					"region": {
+						"x": 1689,
+						"y": 414,
+						"w": 107,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button2_hover.png",
+					"region": {
+						"x": 1689,
+						"y": 448,
+						"w": 96,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button2_off.png",
+					"region": {
+						"x": 1689,
+						"y": 483,
+						"w": 96,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "button2_on.png",
+					"region": {
+						"x": 1773,
+						"y": 518,
+						"w": 96,
+						"h": 33
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag15.jpg",
+					"region": {
+						"x": 1787,
+						"y": 448,
+						"w": 59,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag3.jpg",
+					"region": {
+						"x": 1798,
+						"y": 389,
+						"w": 56,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag14.jpg",
+					"region": {
+						"x": 1848,
+						"y": 441,
+						"w": 58,
+						"h": 48
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag11.jpg",
+					"region": {
+						"x": 1856,
+						"y": 389,
+						"w": 51,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag16.jpg",
+					"region": {
+						"x": 1796,
+						"y": 553,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag17.jpg",
+					"region": {
+						"x": 1808,
+						"y": 607,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag18.jpg",
+					"region": {
+						"x": 1850,
+						"y": 553,
+						"w": 52,
+						"h": 52
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag5.jpg",
+					"region": {
+						"x": 1871,
+						"y": 491,
+						"w": 50,
+						"h": 50
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag7.jpg",
+					"region": {
+						"x": 1908,
+						"y": 441,
+						"w": 60,
+						"h": 41
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag1.jpg",
+					"region": {
+						"x": 1862,
+						"y": 607,
+						"w": 60,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag2.jpg",
+					"region": {
+						"x": 1904,
+						"y": 543,
+						"w": 60,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag10.jpg",
+					"region": {
+						"x": 1923,
+						"y": 484,
+						"w": 60,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag13.jpg",
+					"region": {
+						"x": 1970,
+						"y": 1,
+						"w": 60,
+						"h": 40
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "flag6.jpg",
+					"region": {
+						"x": 1903,
+						"y": 1,
+						"w": 60,
+						"h": 39
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:f1752b38a4d90f1d6f8cd89070508cba:2c450a211555c9d913284cfd4ffafb9b:17126cbd3ff500db69197501df278560$"
+	}
+}

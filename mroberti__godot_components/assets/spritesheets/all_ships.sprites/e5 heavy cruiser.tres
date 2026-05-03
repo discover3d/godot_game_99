@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://cdjrpybla0rbr"]
+
+[ext_resource type="Texture2D" uid="uid://dj26x58j0auwo" path="res://assets/spritesheets/all_ships-0.png" id="1_wrkag"]
+
+[resource]
+atlas = ExtResource("1_wrkag")
+region = Rect2(850, 1, 275, 137)
+margin = Rect2(6, 7, 12, 14)

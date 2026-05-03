@@ -1,0 +1,862 @@
+c08adb725bd73014f3cfdd5764b15d1f
+::res://::1705697478
+arc.gd::GDScript::-1::1705079311::0::1::::<>Node2D<>::
+icon.svg::CompressedTexture2D::7632852801820643580::1705021928::1705697482::1::::<><>::
+main.gd::GDScript::-1::1705080103::0::1::::<>Node2D<>::
+main.tscn::PackedScene::6607299485354040941::1705684106::0::1::::<><>::res://main.gd<>res://arc.gd<>res://RichTextLabel.gd<>res://Node2D.gd<>uid://dg0n784o8qvay::::res://icon.svg<>uid://cb5caut8g28h4::::res://assets/spritesheets/UI_sheet.sprites/button1_on.tres<>uid://cp8ekl2grilxo::::res://assets/spritesheets/UI_sheet.sprites/button1_hover.tres<>res://Ship2D.gd<>uid://vabqc1kn5ltw::::res://assets/spritesheets/all_ships.sprites/e1 dreadnought.tres<>res://movement_module.gd
+movement_module.gd::GDScript::-1::1705684106::0::1::::<>Node2D<>::
+Node2D.gd::GDScript::-1::1705022117::0::1::::<>Node2D<>::
+RichTextLabel.gd::GDScript::-1::1705021928::0::1::::<>RichTextLabel<>::
+Ship2D.gd::GDScript::-1::1705443350::0::1::::<>CharacterBody2D<>::
+::res://addons/::1705612244
+::res://addons/codeandweb.texturepacker/::1705612405
+codeandweb.texturepacker_importer.gd::GDScript::-1::1693238778::0::1::::<>EditorPlugin<>::
+plugin.cfg::TextFile::-1::1693238778::0::1::::<><>::
+texturepacker_import_spritesheet.gd::GDScript::-1::1693238778::0::1::::<>EditorImportPlugin<>::
+::res://addons/codeandweb.texturepacker/spritesheets/::1705612412
+all_ships-0.png::CompressedTexture2D::7848624770338182714::1705612405::1705612410::1::::<><>::
+all_ships.tpsheet::Resource::4559918881747872654::1705612405::1705697484::1::::<><>::
+planets.png::CompressedTexture2D::8165373797671853832::1705612405::1705612410::1::::<><>::
+planets.tpsheet::Resource::400626937348939665::1705612405::1705697483::1::::<><>::
+UI_sheet-0.png::CompressedTexture2D::7024841961198349024::1705612405::1705612411::1::::<><>::
+UI_sheet.tpsheet::Resource::5469164289936114527::1705612405::1705697484::1::::<><>::
+::res://addons/codeandweb.texturepacker/spritesheets/all_ships.sprites/::1705684106
+alien10005.tres::AtlasTexture::6900673139637244330::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+alienshiptex.tres::AtlasTexture::6308131331303849666::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+alienspaceship.tres::AtlasTexture::7276845521883546060::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+aliensprite2.tres::AtlasTexture::7562442443073082265::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+aliensprite.tres::AtlasTexture::5823910301741906130::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+asteroid1.tres::AtlasTexture::742675579304011035::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+bgbattleship.tres::AtlasTexture::8510038182413870193::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+bgspeedship.tres::AtlasTexture::2855251650632262248::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 assault carrier.tres::AtlasTexture::8138783922010631780::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 destroyer.tres::AtlasTexture::5240649479579937288::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 dreadnought.tres::AtlasTexture::1474055151778459080::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 fighters.tres::AtlasTexture::7417275224394983850::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 heavy cruiser.tres::AtlasTexture::6118621220841721004::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 light carrier.tres::AtlasTexture::8838125400406936295::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 scout.tres::AtlasTexture::4432346602917293475::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 starbase.tres::AtlasTexture::1934479663366714284::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 strike carrier.tres::AtlasTexture::770536013808474106::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 super dreadnought.tres::AtlasTexture::293226414431853499::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 titan.tres::AtlasTexture::3999213431606965547::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e1 transport.tres::AtlasTexture::3291086085891812661::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 assault carrier.tres::AtlasTexture::2232927626097664306::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 destroyer.tres::AtlasTexture::8733023935668249092::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 dreadnought.tres::AtlasTexture::8847493528954725491::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 fighters.tres::AtlasTexture::6318822276479852159::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 heavy cruiser.tres::AtlasTexture::2029822581196077966::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 light carrier.tres::AtlasTexture::3964464575286865196::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 scout.tres::AtlasTexture::5400819446301768327::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 starbase.tres::AtlasTexture::3014120097992696535::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 strike carrier.tres::AtlasTexture::5254921668821192495::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 super dreadnought.tres::AtlasTexture::6865718124966683027::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 titan.tres::AtlasTexture::7769056913965610125::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e2 transport.tres::AtlasTexture::4936722457252154277::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e3 destroyer.tres::AtlasTexture::3236614281726285741::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e3 dreadnought.tres::AtlasTexture::3463748399670861408::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e3 frigate.tres::AtlasTexture::5110128427958184516::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e3 heavy cruiser.tres::AtlasTexture::9062198386211227012::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e3 starbase.tres::AtlasTexture::7656430407492143378::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e4 destroyer.tres::AtlasTexture::3257494179326763870::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e4 dreadnought.tres::AtlasTexture::5422588946882364764::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e4 frigate.tres::AtlasTexture::3560984198009801681::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e4 heavy cruiser.tres::AtlasTexture::1121398008962429090::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e4 starbase.tres::AtlasTexture::5686376756445040460::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e5 destroyer.tres::AtlasTexture::2319682726830899571::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e5 dreadnought.tres::AtlasTexture::259164676776775730::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e5 frigate.tres::AtlasTexture::7353837701129711265::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e5 heavy cruiser.tres::AtlasTexture::5003047536478440415::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e5 starbase.tres::AtlasTexture::443931411757571149::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 assault transport.tres::AtlasTexture::4304707224188344086::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 destroyer.tres::AtlasTexture::974523175774120652::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 dreadnought.tres::AtlasTexture::5919020592141584293::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 frigate.tres::AtlasTexture::7812972116951178541::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 heavy cruiser.tres::AtlasTexture::3736012115185765723::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 starbase.tres::AtlasTexture::8056728212059860238::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e6 super dreadnought.tres::AtlasTexture::5633230992659015013::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 assault carrier.tres::AtlasTexture::3474011301358226280::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 destroyer.tres::AtlasTexture::5055654528754282088::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 dreadnought.tres::AtlasTexture::2167266034622212968::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 fighters.tres::AtlasTexture::8387848509359004618::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 heavy cruiser.tres::AtlasTexture::4813766110734193995::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 light carrier.tres::AtlasTexture::8519296184430806100::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 scout.tres::AtlasTexture::2151463925075289030::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 starbase.tres::AtlasTexture::9163042746067575962::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 strike carrier.tres::AtlasTexture::7895681351173041206::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 super dreadnought.tres::AtlasTexture::2003979028301874814::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 titan.tres::AtlasTexture::6683756245368039995::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e7 transport.tres::AtlasTexture::5568340759414762546::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 assault transport.tres::AtlasTexture::6353134799154438174::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 battlecruiser.tres::AtlasTexture::426362924241895689::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 destroyer.tres::AtlasTexture::6861572214081276610::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 dreadnought.tres::AtlasTexture::7692277817949340016::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 frigate.tres::AtlasTexture::7603591792719862363::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 heavy cruiser.tres::AtlasTexture::888737412633806520::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 leaviathan.tres::AtlasTexture::687578262797586497::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e8 starbase.tres::AtlasTexture::3554022082065116134::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e9 destroyer.tres::AtlasTexture::4273910706359768652::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e9 dreadnought.tres::AtlasTexture::4096007281475682765::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e9 frigate.tres::AtlasTexture::2155412002581052168::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e9 leviathan.tres::AtlasTexture::7399230262400616400::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e9 starbase.tres::AtlasTexture::5608626533029399223::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e10 battlecruiser.tres::AtlasTexture::5521731687840294249::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e10 destroyer.tres::AtlasTexture::3301662415142493755::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e10 dreadnought.tres::AtlasTexture::9161837740769432243::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e10 frigate.tres::AtlasTexture::5890687342224030298::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e10 starbase.tres::AtlasTexture::3269377611455390216::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e11 battlecruiser.tres::AtlasTexture::3134969524111040043::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e11 destroyer.tres::AtlasTexture::2785512255301104650::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e11 dreadnought.tres::AtlasTexture::8854831391752053169::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e11 frigate.tres::AtlasTexture::6497914706077506120::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e11 starbase.tres::AtlasTexture::5659863062108239599::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 assault transport.tres::AtlasTexture::2035253715758200022::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 battlecruiser.tres::AtlasTexture::1852017789310124343::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 destroyer.tres::AtlasTexture::8844974144772573410::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 dreadnought.tres::AtlasTexture::3133669900041378402::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 frigate.tres::AtlasTexture::1008426591362198162::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 heavy cruiser.tres::AtlasTexture::7177062123006412615::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 leviathan.tres::AtlasTexture::2729886751505128410::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+e12 starbase.tres::AtlasTexture::5438578407465367774::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+fighters1.tres::AtlasTexture::2645422195871407419::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+fighters2.tres::AtlasTexture::7171877153219598076::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+fighters3.tres::AtlasTexture::1374152495274480992::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+fighterspr1.tres::AtlasTexture::8880849404472653064::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+glowtube2.tres::AtlasTexture::6656951504040188824::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+glowtube.tres::AtlasTexture::7315863582296913600::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+grad1.tres::AtlasTexture::794990906341037905::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+heavyfreighter.tres::AtlasTexture::4928694122247522689::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+left_hbar.tres::AtlasTexture::1255130874132140413::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+medfighter.tres::AtlasTexture::2634233011671674719::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+medfrighter.tres::AtlasTexture::6230918539298648909::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+ospaceship-main.tres::AtlasTexture::5825854371905867917::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+pipe1.tres::AtlasTexture::3732333670078266890::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+pipe2.tres::AtlasTexture::7039678584448421854::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+pipe3.tres::AtlasTexture::3188142851584075633::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+right_hbar.tres::AtlasTexture::1551845828282730549::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+scout.tres::AtlasTexture::6677225708728522313::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+smallfighter0005.tres::AtlasTexture::5408180213940078208::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+smallfreighterspr.tres::AtlasTexture::7331344816822098239::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+spaceshipspr.tres::AtlasTexture::7782828541821822708::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+spacestation.tres::AtlasTexture::5573706214334338222::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+speedship.tres::AtlasTexture::3315737169660732275::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+spshipspr1.tres::AtlasTexture::7763116583259898002::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+titan.tres::AtlasTexture::6772779787927211224::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+topdownfighter.tres::AtlasTexture::4457466214462035786::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+xspr5.tres::AtlasTexture::3712776370879689288::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://addons/codeandweb.texturepacker/spritesheets/all_ships-0.png
+::res://addons/codeandweb.texturepacker/spritesheets/planets.sprites/::1705684106
+barren 1.tres::AtlasTexture::7880819388811529293::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+barren 2.tres::AtlasTexture::4826872653873905889::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+barren 3.tres::AtlasTexture::3195747286292911986::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+barren 4.tres::AtlasTexture::1973470453328242639::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+burning 1.tres::AtlasTexture::3284855700166235206::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+burning 2.tres::AtlasTexture::1371156336007959933::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+cold 1.tres::AtlasTexture::284870240176894108::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+cold 2.tres::AtlasTexture::7364593552571901853::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+gas 1.tres::AtlasTexture::8474915414660700940::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+gas 2.tres::AtlasTexture::7710478229611855680::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+shattered 1.tres::AtlasTexture::243957604639976136::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+shattered 2.tres::AtlasTexture::9071314909521013532::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+temperate 1.tres::AtlasTexture::397680404796385308::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+temperate 2.tres::AtlasTexture::7147389899717023009::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+temperate 3.tres::AtlasTexture::4915837930063305932::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+temperate 4.tres::AtlasTexture::1315600899079300046::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+toxic 1.tres::AtlasTexture::5981031623323395483::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+toxic 2.tres::AtlasTexture::639089995559745180::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+warm 1.tres::AtlasTexture::471206726179125400::1705697483::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+warm 2.tres::AtlasTexture::3794091010067664862::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+water 1.tres::AtlasTexture::1573011508580248515::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+water 2.tres::AtlasTexture::415650831626182328::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://addons/codeandweb.texturepacker/spritesheets/planets.png
+::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet.sprites/::1705684106
+1lrotate_128.tres::AtlasTexture::7267802717479543507::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+2move_128.tres::AtlasTexture::2213640941587616077::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+3rrotate_128.tres::AtlasTexture::3326756699524268245::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+4beam_128.tres::AtlasTexture::6322755801881656434::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+5missiles_128.tres::AtlasTexture::4961504806439075007::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+6target_128.tres::AtlasTexture::836169380167835288::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+barren.tres::AtlasTexture::1445806285116200270::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+big_frame.tres::AtlasTexture::1274679461693322836::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button1_hover.tres::AtlasTexture::5894059833513004312::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button1_off.tres::AtlasTexture::8670947214480387252::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button1_on.tres::AtlasTexture::4905084058958334119::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button2_hover.tres::AtlasTexture::4570839496684937433::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button2_off.tres::AtlasTexture::8331925643746790540::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button2_on.tres::AtlasTexture::3423201455667870780::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button3_hover.tres::AtlasTexture::3942341038817260922::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button3_off.tres::AtlasTexture::4406004140480205269::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+button3_on.tres::AtlasTexture::1349904980745615083::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+buttonNormal2.tres::AtlasTexture::8460953520844217316::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+buttonNormal.tres::AtlasTexture::2241451441335274026::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+buttonOver2.tres::AtlasTexture::5009222928453141923::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+buttonOver.tres::AtlasTexture::5718968085142683578::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+Button_bg.tres::AtlasTexture::1221990885866541022::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag1.tres::AtlasTexture::6901804488984551908::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag2.tres::AtlasTexture::987965482643735037::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag3.tres::AtlasTexture::3240929667650777347::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag4.tres::AtlasTexture::3270447370059998207::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag5.tres::AtlasTexture::7828571967791781153::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag6.tres::AtlasTexture::539832674817323889::1705697484::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag7.tres::AtlasTexture::3191426393505203169::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag8.tres::AtlasTexture::3631457108218727831::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag9.tres::AtlasTexture::8608251186174015491::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag10.tres::AtlasTexture::4297221892416101604::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag11.tres::AtlasTexture::35556926789607653::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag12.tres::AtlasTexture::455944135651272593::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag13.tres::AtlasTexture::4199897043105502552::1705697484::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag14.tres::AtlasTexture::4765963414552632610::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag15.tres::AtlasTexture::1751122966183701277::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag16.tres::AtlasTexture::8809221409023440018::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag17.tres::AtlasTexture::3605199904932370458::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+flag18.tres::AtlasTexture::7908252902375847144::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_beam_64.tres::AtlasTexture::849347109604637699::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_beam_128.tres::AtlasTexture::7322432512663168454::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_beam_256.tres::AtlasTexture::3520255443716043048::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_lrotate_64.tres::AtlasTexture::7216308152151994185::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_lrotate_128.tres::AtlasTexture::7616185472209285299::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_lrotate_256.tres::AtlasTexture::7650579476793262991::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_missiles_64.tres::AtlasTexture::7995812851519471418::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_missiles_128.tres::AtlasTexture::1899060705973003498::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_missiles_256.tres::AtlasTexture::7743776229327189199::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_move_64.tres::AtlasTexture::1042623871357717348::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_move_128.tres::AtlasTexture::5318425178402996286::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_move_256.tres::AtlasTexture::5501133255356954999::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_rrotate_64.tres::AtlasTexture::6814765483606788875::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_rrotate_128.tres::AtlasTexture::8975851674177979603::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_rrotate_256.tres::AtlasTexture::334174289330947858::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_target_64.tres::AtlasTexture::7801043891710748381::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_target_128.tres::AtlasTexture::5455330031215654879::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+gui_target_256.tres::AtlasTexture::4776336976459808089::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+hexBackground1.tres::AtlasTexture::2530490081105297457::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+hostile.tres::AtlasTexture::6534808627156495188::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+minimal.tres::AtlasTexture::2721470672197355382::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+planet1.tres::AtlasTexture::2224432419010418981::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+planet2.tres::AtlasTexture::2814913033066287602::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+planet3.tres::AtlasTexture::4636457371456999187::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+planet4.tres::AtlasTexture::6641485497401309165::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+reticle2.tres::AtlasTexture::8944193997076015447::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+reticle3.tres::AtlasTexture::5407418416974001519::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+reticle.tres::AtlasTexture::3460317994584940582::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+shipPanel.tres::AtlasTexture::210707905270724561::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+terran.tres::AtlasTexture::5298958800398098309::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+titleText.tres::AtlasTexture::8410707020736104835::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://addons/codeandweb.texturepacker/spritesheets/UI_sheet-0.png
+::res://assets/::1705612447
+::res://assets/spritesheets/::1705684106
+all_ships-0.png::CompressedTexture2D::7848624770338182714::1705612435::1705612454::1::::<><>::
+all_ships.tpsheet::Resource::4559918881747872654::1705612435::1705697484::1::::<><>::
+planets.png::CompressedTexture2D::8165373797671853832::1705612435::1705612454::1::::<><>::
+planets.tpsheet::Resource::400626937348939665::1705612435::1705697482::1::::<><>::
+UI_sheet-0.png::CompressedTexture2D::7024841961198349024::1705612435::1705612455::1::::<><>::
+UI_sheet.tpsheet::Resource::5469164289936114527::1705612435::1705697483::1::::<><>::
+::res://assets/spritesheets/all_ships.sprites/::1705612456
+alien10005.tres::AtlasTexture::6900673139637244330::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+alienshiptex.tres::AtlasTexture::6308131331303849666::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+alienspaceship.tres::AtlasTexture::7276845521883546060::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+aliensprite2.tres::AtlasTexture::7562442443073082265::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+aliensprite.tres::AtlasTexture::5823910301741906130::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+asteroid1.tres::AtlasTexture::742675579304011035::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+bgbattleship.tres::AtlasTexture::8510038182413870193::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+bgspeedship.tres::AtlasTexture::2855251650632262248::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 assault carrier.tres::AtlasTexture::8138783922010631780::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 destroyer.tres::AtlasTexture::5240649479579937288::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 dreadnought.tres::AtlasTexture::1474055151778459080::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 fighters.tres::AtlasTexture::7417275224394983850::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 heavy cruiser.tres::AtlasTexture::6118621220841721004::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 light carrier.tres::AtlasTexture::8838125400406936295::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 scout.tres::AtlasTexture::4432346602917293475::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 starbase.tres::AtlasTexture::1934479663366714284::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 strike carrier.tres::AtlasTexture::770536013808474106::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 super dreadnought.tres::AtlasTexture::293226414431853499::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 titan.tres::AtlasTexture::3999213431606965547::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e1 transport.tres::AtlasTexture::3291086085891812661::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 assault carrier.tres::AtlasTexture::2232927626097664306::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 destroyer.tres::AtlasTexture::8733023935668249092::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 dreadnought.tres::AtlasTexture::8847493528954725491::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 fighters.tres::AtlasTexture::6318822276479852159::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 heavy cruiser.tres::AtlasTexture::2029822581196077966::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 light carrier.tres::AtlasTexture::3964464575286865196::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 scout.tres::AtlasTexture::5400819446301768327::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 starbase.tres::AtlasTexture::3014120097992696535::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 strike carrier.tres::AtlasTexture::5254921668821192495::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 super dreadnought.tres::AtlasTexture::6865718124966683027::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 titan.tres::AtlasTexture::7769056913965610125::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e2 transport.tres::AtlasTexture::4936722457252154277::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e3 destroyer.tres::AtlasTexture::3236614281726285741::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e3 dreadnought.tres::AtlasTexture::3463748399670861408::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e3 frigate.tres::AtlasTexture::5110128427958184516::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e3 heavy cruiser.tres::AtlasTexture::9062198386211227012::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e3 starbase.tres::AtlasTexture::7656430407492143378::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e4 destroyer.tres::AtlasTexture::3257494179326763870::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e4 dreadnought.tres::AtlasTexture::5422588946882364764::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e4 frigate.tres::AtlasTexture::3560984198009801681::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e4 heavy cruiser.tres::AtlasTexture::1121398008962429090::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e4 starbase.tres::AtlasTexture::5686376756445040460::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e5 destroyer.tres::AtlasTexture::2319682726830899571::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e5 dreadnought.tres::AtlasTexture::259164676776775730::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e5 frigate.tres::AtlasTexture::7353837701129711265::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e5 heavy cruiser.tres::AtlasTexture::5003047536478440415::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e5 starbase.tres::AtlasTexture::443931411757571149::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 assault transport.tres::AtlasTexture::4304707224188344086::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 destroyer.tres::AtlasTexture::974523175774120652::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 dreadnought.tres::AtlasTexture::5919020592141584293::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 frigate.tres::AtlasTexture::7812972116951178541::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 heavy cruiser.tres::AtlasTexture::3736012115185765723::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 starbase.tres::AtlasTexture::8056728212059860238::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e6 super dreadnought.tres::AtlasTexture::5633230992659015013::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 assault carrier.tres::AtlasTexture::3474011301358226280::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 destroyer.tres::AtlasTexture::5055654528754282088::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 dreadnought.tres::AtlasTexture::2167266034622212968::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 fighters.tres::AtlasTexture::8387848509359004618::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 heavy cruiser.tres::AtlasTexture::4813766110734193995::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 light carrier.tres::AtlasTexture::8519296184430806100::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 scout.tres::AtlasTexture::2151463925075289030::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 starbase.tres::AtlasTexture::9163042746067575962::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 strike carrier.tres::AtlasTexture::7895681351173041206::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 super dreadnought.tres::AtlasTexture::2003979028301874814::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 titan.tres::AtlasTexture::6683756245368039995::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e7 transport.tres::AtlasTexture::5568340759414762546::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 assault transport.tres::AtlasTexture::6353134799154438174::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 battlecruiser.tres::AtlasTexture::426362924241895689::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 destroyer.tres::AtlasTexture::6861572214081276610::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 dreadnought.tres::AtlasTexture::7692277817949340016::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 frigate.tres::AtlasTexture::7603591792719862363::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 heavy cruiser.tres::AtlasTexture::888737412633806520::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 leaviathan.tres::AtlasTexture::687578262797586497::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e8 starbase.tres::AtlasTexture::3554022082065116134::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e9 destroyer.tres::AtlasTexture::4273910706359768652::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e9 dreadnought.tres::AtlasTexture::4096007281475682765::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e9 frigate.tres::AtlasTexture::2155412002581052168::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e9 leviathan.tres::AtlasTexture::7399230262400616400::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e9 starbase.tres::AtlasTexture::5608626533029399223::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e10 battlecruiser.tres::AtlasTexture::5521731687840294249::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e10 destroyer.tres::AtlasTexture::3301662415142493755::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e10 dreadnought.tres::AtlasTexture::9161837740769432243::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e10 frigate.tres::AtlasTexture::5890687342224030298::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e10 starbase.tres::AtlasTexture::3269377611455390216::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e11 battlecruiser.tres::AtlasTexture::3134969524111040043::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e11 destroyer.tres::AtlasTexture::2785512255301104650::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e11 dreadnought.tres::AtlasTexture::8854831391752053169::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e11 frigate.tres::AtlasTexture::6497914706077506120::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e11 starbase.tres::AtlasTexture::5659863062108239599::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 assault transport.tres::AtlasTexture::2035253715758200022::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 battlecruiser.tres::AtlasTexture::1852017789310124343::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 destroyer.tres::AtlasTexture::8844974144772573410::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 dreadnought.tres::AtlasTexture::3133669900041378402::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 frigate.tres::AtlasTexture::1008426591362198162::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 heavy cruiser.tres::AtlasTexture::7177062123006412615::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 leviathan.tres::AtlasTexture::2729886751505128410::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+e12 starbase.tres::AtlasTexture::5438578407465367774::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+fighters1.tres::AtlasTexture::2645422195871407419::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+fighters2.tres::AtlasTexture::7171877153219598076::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+fighters3.tres::AtlasTexture::1374152495274480992::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+fighterspr1.tres::AtlasTexture::8880849404472653064::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+glowtube2.tres::AtlasTexture::6656951504040188824::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+glowtube.tres::AtlasTexture::7315863582296913600::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+grad1.tres::AtlasTexture::794990906341037905::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+heavyfreighter.tres::AtlasTexture::4928694122247522689::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+left_hbar.tres::AtlasTexture::1255130874132140413::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+medfighter.tres::AtlasTexture::2634233011671674719::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+medfrighter.tres::AtlasTexture::6230918539298648909::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+ospaceship-main.tres::AtlasTexture::5825854371905867917::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+pipe1.tres::AtlasTexture::3732333670078266890::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+pipe2.tres::AtlasTexture::7039678584448421854::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+pipe3.tres::AtlasTexture::3188142851584075633::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+right_hbar.tres::AtlasTexture::1551845828282730549::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+scout.tres::AtlasTexture::6677225708728522313::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+smallfighter0005.tres::AtlasTexture::5408180213940078208::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+smallfreighterspr.tres::AtlasTexture::7331344816822098239::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+spaceshipspr.tres::AtlasTexture::7782828541821822708::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+spacestation.tres::AtlasTexture::5573706214334338222::1705697484::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+speedship.tres::AtlasTexture::3315737169660732275::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+spshipspr1.tres::AtlasTexture::7763116583259898002::1705697482::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+titan.tres::AtlasTexture::6772779787927211224::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+topdownfighter.tres::AtlasTexture::4457466214462035786::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+xspr5.tres::AtlasTexture::3712776370879689288::1705697483::0::1::::<><>::uid://dj26x58j0auwo::::res://assets/spritesheets/all_ships-0.png
+::res://assets/spritesheets/planets.sprites/::1705612455
+barren 1.tres::AtlasTexture::7880819388811529293::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+barren 2.tres::AtlasTexture::4826872653873905889::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+barren 3.tres::AtlasTexture::3195747286292911986::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+barren 4.tres::AtlasTexture::1973470453328242639::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+burning 1.tres::AtlasTexture::3284855700166235206::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+burning 2.tres::AtlasTexture::1371156336007959933::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+cold 1.tres::AtlasTexture::284870240176894108::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+cold 2.tres::AtlasTexture::7364593552571901853::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+gas 1.tres::AtlasTexture::8474915414660700940::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+gas 2.tres::AtlasTexture::7710478229611855680::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+shattered 1.tres::AtlasTexture::243957604639976136::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+shattered 2.tres::AtlasTexture::9071314909521013532::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+temperate 1.tres::AtlasTexture::397680404796385308::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+temperate 2.tres::AtlasTexture::7147389899717023009::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+temperate 3.tres::AtlasTexture::4915837930063305932::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+temperate 4.tres::AtlasTexture::1315600899079300046::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+toxic 1.tres::AtlasTexture::5981031623323395483::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+toxic 2.tres::AtlasTexture::639089995559745180::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+warm 1.tres::AtlasTexture::471206726179125400::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+warm 2.tres::AtlasTexture::3794091010067664862::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+water 1.tres::AtlasTexture::1573011508580248515::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+water 2.tres::AtlasTexture::415650831626182328::1705697482::0::1::::<><>::uid://dolmrptquqapk::::res://assets/spritesheets/planets.png
+::res://assets/spritesheets/UI2_sheet/::1705684106
+UI2.png::CompressedTexture2D::6746692208247506676::1705684106::1705684106::1::::<><>::
+UI2.tpsheet::Resource::4192445727935690311::1705684106::1705697486::1::::<><>::
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/::1705684106
+Box-Content-Pattern2.tres::AtlasTexture::4138096159064819015::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+Box-Content-Pattern.tres::AtlasTexture::6810906870063030289::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+box_portrait_frame.tres::AtlasTexture::1590026378670306557::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+box_portrait_mask.tres::AtlasTexture::6951926433502052965::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+button_background.tres::AtlasTexture::5044509768945565897::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+character_eq_merge1.tres::AtlasTexture::8729449008145971467::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+character_eq_merge2.tres::AtlasTexture::770729999603410164::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+character_eq_merge3.tres::AtlasTexture::136133800621020263::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_box_frame.tres::AtlasTexture::702693091649375321::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_d2.tres::AtlasTexture::8485862158177770603::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_d.tres::AtlasTexture::3433546963346405135::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_h2.tres::AtlasTexture::2100509136705979174::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_h.tres::AtlasTexture::1258287270525090936::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_n2.tres::AtlasTexture::2828417663805385630::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_n.tres::AtlasTexture::5635761510775196840::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_p2.tres::AtlasTexture::3308992072343050607::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+close_p.tres::AtlasTexture::6672230863598858617::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+equipment_box_icon.tres::AtlasTexture::4304664002383150543::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_ammo.tres::AtlasTexture::5057802615939539251::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_artifact.tres::AtlasTexture::1243362767804370278::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_belt.tres::AtlasTexture::2371812464690723219::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_boots.tres::AtlasTexture::1465377182467797537::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_bracers.tres::AtlasTexture::6412966923900745254::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_chest.tres::AtlasTexture::9051601194023744016::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_dogtags.tres::AtlasTexture::7882254693317899447::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_gloves.tres::AtlasTexture::8070627754457142054::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_helmet.tres::AtlasTexture::8728572068130861377::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_implant.tres::AtlasTexture::5917745032781186145::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_insignia.tres::AtlasTexture::3199971308584974204::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_pants.tres::AtlasTexture::3584230652151384063::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+eq_slot_weapon.tres::AtlasTexture::6116632831066318068::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+glean_h.tres::AtlasTexture::5896899352257370531::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+glean_n.tres::AtlasTexture::170266307810718530::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+glean_p.tres::AtlasTexture::1463038941738741050::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_example.tres::AtlasTexture::3872051915574193142::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_holder.tres::AtlasTexture::5502334181588414842::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_roll_box1.tres::AtlasTexture::3399767941737632151::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_roll_box.tres::AtlasTexture::8827142662847786761::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_slot_empty.tres::AtlasTexture::1525447277657600321::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+left_arrow_h.tres::AtlasTexture::4956662783140104526::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+left_arrow_n.tres::AtlasTexture::4129500000216283972::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+left_arrow_p.tres::AtlasTexture::805692135525197229::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+need_h.tres::AtlasTexture::282809919613590666::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+need_n.tres::AtlasTexture::8225539086016937822::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+need_p.tres::AtlasTexture::7975807033682515989::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+normal_box_no_close.tres::AtlasTexture::5960084476346848199::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+normal_box_with_close.tres::AtlasTexture::1812467650151020431::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+reputation_bg.tres::AtlasTexture::7308220875334934305::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rep_empty_frame.tres::AtlasTexture::7952980315769866614::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rep_fill_green.tres::AtlasTexture::653101804259139594::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rep_fill_red.tres::AtlasTexture::783137831992186218::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rep_fill_yellow.tres::AtlasTexture::6582547004034629322::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+right_arrow_h.tres::AtlasTexture::7471941538355446083::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+right_arrow_n.tres::AtlasTexture::525737699903735256::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+right_arrow_p.tres::AtlasTexture::3783819992107182144::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+roll_items_timer_fill.tres::AtlasTexture::4799822707514833793::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+simple_box.tres::AtlasTexture::4114660733401144100::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+special_box.tres::AtlasTexture::5328640126000239967::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tab_hovered.tres::AtlasTexture::6082214898502202983::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tab_not_selected.tres::AtlasTexture::1516756685095279422::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tab_pressed.tres::AtlasTexture::497007696272477071::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tab_selected.tres::AtlasTexture::7762118196682037989::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+timer_frame_empty.tres::AtlasTexture::8670917239934726943::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+token_battalion.tres::AtlasTexture::4557572530911561290::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+token_bg.tres::AtlasTexture::8371444303122228867::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+token_skirmish.tres::AtlasTexture::366432057060948810::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+token_squad.tres::AtlasTexture::4120209408842717013::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+token_war.tres::AtlasTexture::7526079895879766118::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Additional Action Bar Frames/::1705684106
+aabf_icon_example.tres::AtlasTexture::1225178918338793420::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+acb_bg.tres::AtlasTexture::4679529711826069236::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+acb_frame.tres::AtlasTexture::6233445139462426219::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+acb_mask.tres::AtlasTexture::8688423712907888940::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+announcement_merge.tres::AtlasTexture::7700510598957952585::1705684106::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_cast_effect.tres::AtlasTexture::2269822234342006126::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_cooldown_effect.tres::AtlasTexture::7853881686971104480::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_hovered_effect.tres::AtlasTexture::6364576737160284737::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_pressed_effects.tres::AtlasTexture::5641003058835077726::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Announcement/::1705684106
+announcement_merge.tres::AtlasTexture::6587560552550081421::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+announce_bottom_border.tres::AtlasTexture::1599355366394078048::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+announce_top_border.tres::AtlasTexture::2946513620157490217::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+bottom_highlight.tres::AtlasTexture::105928994079003769::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+head_highlight.tres::AtlasTexture::8100659134662097293::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Chat/::1705684106
+channel_event.tres::AtlasTexture::4133754131321641046::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+channel_hovered.tres::AtlasTexture::6031594248736309651::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+channel_not_selected.tres::AtlasTexture::6872808375940721451::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+channel_selected.tres::AtlasTexture::343222960230997484::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+chat_bubble_symbol.tres::AtlasTexture::5616548429465866932::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+chat_side_block.tres::AtlasTexture::4868469120821316027::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+expand_symbol.tres::AtlasTexture::558038842424048755::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+text_container.tres::AtlasTexture::6823790739657855366::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+type_box.tres::AtlasTexture::2178005260840150324::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Chat/Content Scoll/::1705684106
+chat_rail.tres::AtlasTexture::2748708484691298007::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_h.tres::AtlasTexture::2626371414332365625::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_n.tres::AtlasTexture::2788274909676211811::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_p.tres::AtlasTexture::9195786563052789362::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slider_h_d.tres::AtlasTexture::8812405561187318247::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slider_n.tres::AtlasTexture::7142153752733131708::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_h.tres::AtlasTexture::6497576811195202700::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_n.tres::AtlasTexture::6465041230646851445::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_p.tres::AtlasTexture::822128714315849893::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Companion Frame and Action Bar/::1705684106
+companion_base_frame.tres::AtlasTexture::666867391690300133::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_example_portrait.tres::AtlasTexture::911758770925825506::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_frame_merge1.tres::AtlasTexture::368263546627814062::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_hp_fill.tres::AtlasTexture::2064049869553386980::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_portrait_frame.tres::AtlasTexture::507533486062616812::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_portrait_mask.tres::AtlasTexture::3015996854573395819::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_bar.tres::AtlasTexture::1498765164022567703::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_bar_and_state.tres::AtlasTexture::5714113618387652066::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_entry_example.tres::AtlasTexture::3527792484167712323::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_entry_frame.tres::AtlasTexture::8101298837695058003::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_entry_mask.tres::AtlasTexture::5837449415026725077::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_hovered_effect.tres::AtlasTexture::4065670685739261987::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_skill_pressed_effect.tres::AtlasTexture::2712224247817155786::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+companion_state_frame.tres::AtlasTexture::6689577127596174117::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Companion Frame and Action Bar/Drop-Up/::1705684106
+drop_up_frame_holder.tres::AtlasTexture::657293317441446202::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+dub_h.tres::AtlasTexture::2345154432250751548::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+dub_n.tres::AtlasTexture::7489879002932035343::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+dub_p.tres::AtlasTexture::8194763996141804128::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Cursors/::1705684106
+cursor_attack.tres::AtlasTexture::5229907681140710911::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_attack_d.tres::AtlasTexture::2874899618419861918::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_attack_e.tres::AtlasTexture::3254180153631239200::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_interract.tres::AtlasTexture::5454553343685179693::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_interract_d.tres::AtlasTexture::4784468713099382861::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_interract_e.tres::AtlasTexture::2021851007471328795::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_loot.tres::AtlasTexture::8706117580214347699::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_loot_d.tres::AtlasTexture::9137177608519262660::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_loot_e.tres::AtlasTexture::8807212053180006443::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_normal.tres::AtlasTexture::4517539932018667600::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_normal_disabled.tres::AtlasTexture::548906231734054064::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_normal_event.tres::AtlasTexture::3099192713546174934::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_repair.tres::AtlasTexture::3544400792515131863::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_repair_d.tres::AtlasTexture::3634210530032540744::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_repair_e.tres::AtlasTexture::277945224836093170::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_talk.tres::AtlasTexture::8931408584891150298::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_talk_d.tres::AtlasTexture::8374597659268984816::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_talk_e.tres::AtlasTexture::5452211050942945080::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_trade.tres::AtlasTexture::8855679281075817123::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_trade_d.tres::AtlasTexture::8924524776209070967::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cursor_trade_e.tres::AtlasTexture::5610959211141248358::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Faction Emblems/::1705684106
+faction_frame.tres::AtlasTexture::4222706811067307749::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+faction_mask.tres::AtlasTexture::1297751226847429039::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+fe_1.tres::AtlasTexture::7391025732690875264::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+fe_2.tres::AtlasTexture::8692086434076679253::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+fe_3.tres::AtlasTexture::1039505889989404878::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+fe_4.tres::AtlasTexture::7280868092263010255::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Main Action Bar/::1705684106
+add_d.tres::AtlasTexture::5251347062264889027::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+add_h.tres::AtlasTexture::1523402955016922826::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+add_n.tres::AtlasTexture::1554376496583234492::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+add_p.tres::AtlasTexture::7767209368149670370::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_d.tres::AtlasTexture::5389338319497943646::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_h.tres::AtlasTexture::2340437905169670885::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_n.tres::AtlasTexture::4106088096888597722::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_p.tres::AtlasTexture::3461094336747122927::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lids_bottom_left.tres::AtlasTexture::7597810655659708324::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lids_bottom_right.tres::AtlasTexture::3096245353318081356::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lids_top_left.tres::AtlasTexture::3977230022132844158::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lids_top_right.tres::AtlasTexture::2043302628412197455::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lock_d.tres::AtlasTexture::8654964046769456927::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lock_h.tres::AtlasTexture::147844342035499905::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lock_n.tres::AtlasTexture::2624705639487707720::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+lock_p.tres::AtlasTexture::7414893429544079821::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mab_frame.tres::AtlasTexture::8355389472153477686::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mab_icon_example.tres::AtlasTexture::7555352993328816809::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mab_mask.tres::AtlasTexture::3601236968432367587::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+main_action_bar.tres::AtlasTexture::7860952154968340267::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_casting_effect.tres::AtlasTexture::3778876982107609966::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_cooldown_effect.tres::AtlasTexture::8670204615057871567::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_hovered_effect.tres::AtlasTexture::4172374111060237401::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slot_pressed_effect.tres::AtlasTexture::7187387616140452447::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+unlock_d.tres::AtlasTexture::4247968505552827039::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+unlock_h.tres::AtlasTexture::6913766042393817838::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+unlock_n.tres::AtlasTexture::5396299762372742087::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+unlock_p.tres::AtlasTexture::3747866274902702525::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_d.tres::AtlasTexture::2456464556598763640::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_h.tres::AtlasTexture::469188756667339843::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_n.tres::AtlasTexture::5159517423374921001::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_p.tres::AtlasTexture::7008699089820699712::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+xp_cover.tres::AtlasTexture::4910271031806904368::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+xp_fill.tres::AtlasTexture::1684362755109628368::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Minimap/::1705684106
+clock_panel.tres::AtlasTexture::3970808710679124078::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+location_black_bg.tres::AtlasTexture::3977309090099989024::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+minimap_example_map.tres::AtlasTexture::7343155429892154060::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+minimap_frame.tres::AtlasTexture::1828236610358302644::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+minimap_frame_merge.tres::AtlasTexture::1332077106608008946::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mini_map_mask.tres::AtlasTexture::8720714190339797667::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_possition.tres::AtlasTexture::5760801463002386141::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zin_d.tres::AtlasTexture::6054961790128172168::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zin_h.tres::AtlasTexture::5580300697748632681::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zin_n.tres::AtlasTexture::2034921570878461235::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zin_p.tres::AtlasTexture::1716310323872105350::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zoom_pannel.tres::AtlasTexture::6067125261551690488::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zout_d.tres::AtlasTexture::7164282513216390880::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zout_h.tres::AtlasTexture::6997511919741467063::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zout_n.tres::AtlasTexture::3173026704240902329::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+zout_p.tres::AtlasTexture::8487567467241598399::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Party Frames/::1705684106
+party_entry_base.tres::AtlasTexture::1672755489259271981::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_entry_merge_1.tres::AtlasTexture::6530733101132229126::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_entry_merge_2.tres::AtlasTexture::1849372752719764393::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_hp.tres::AtlasTexture::6577987355239921469::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_blue.tres::AtlasTexture::338889501618188417::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_cyan.tres::AtlasTexture::1381630317695944198::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_desaturated.tres::AtlasTexture::1157024417199466349::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_lightgreen.tres::AtlasTexture::5108909300831513359::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_orange.tres::AtlasTexture::6770165956937801923::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_purple.tres::AtlasTexture::6682911772081773320::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_fill_resrouce_yellow.tres::AtlasTexture::6719558067965653756::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_leader.tres::AtlasTexture::3214993812457411885::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_level_circle.tres::AtlasTexture::6452993811928750142::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_portirat_mask.tres::AtlasTexture::4286219622765102578::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_portrait_example.tres::AtlasTexture::3200953484193034754::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+party_portrait_frame.tres::AtlasTexture::5561527163458601468::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Player and Target Frame Progressions/::1705684106
+boss_frame.tres::AtlasTexture::3269191920951259126::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+elite_frame.tres::AtlasTexture::2313653789848417573::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+example_portrait.tres::AtlasTexture::1935075277275062790::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+normal_frame.tres::AtlasTexture::3836346335931850580::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+portrait_mask.tres::AtlasTexture::590590072936262639::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rare_frame.tres::AtlasTexture::3461295942072756185::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Player Buff-Debuff/::1705684106
+cooldown_bg.tres::AtlasTexture::2238057816831378244::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pbd_mask.tres::AtlasTexture::7266565627167324761::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pbd_negative_buff.tres::AtlasTexture::1360749889183753497::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pbd_positive_buff.tres::AtlasTexture::5784404685752618905::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pdb_example_icon.tres::AtlasTexture::580466439150694950::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Player Cast Bar/::1705684106
+pcb_base.tres::AtlasTexture::4658027042354191817::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pcb_fill.tres::AtlasTexture::8165277579465436503::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pcb_icon.tres::AtlasTexture::6171329372059871903::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pcb_icon_frame.tres::AtlasTexture::8257174303350376279::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pcb_icon_mask.tres::AtlasTexture::8096461465287647009::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+pcb_merge.tres::AtlasTexture::4662796059580624204::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Player Frame/::1705684106
+faction_frame.tres::AtlasTexture::490347157516473644::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+faction_icon.tres::AtlasTexture::8619387183565124891::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+faction_mask.tres::AtlasTexture::1513885903296443705::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_frame_base.tres::AtlasTexture::8810710203844073950::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_frame_merge.tres::AtlasTexture::1780566875578752931::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_hp_fill.tres::AtlasTexture::445890502851945630::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_level_circle.tres::AtlasTexture::641525311055538444::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_party_leader.tres::AtlasTexture::7945427699086546514::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_portrait_example.tres::AtlasTexture::894398350593506545::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_portrait_frame.tres::AtlasTexture::4668612607054264163::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_portrait_mask.tres::AtlasTexture::5349444501828420389::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_blue.tres::AtlasTexture::1076408687675998605::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_cyan.tres::AtlasTexture::908729665226904389::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_desaturated.tres::AtlasTexture::3275212504866084230::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_lightgreen.tres::AtlasTexture::7264039731854921443::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_orange.tres::AtlasTexture::5503533568585344823::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_purple.tres::AtlasTexture::3436015156955221751::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+player_resource_fill_yellow.tres::AtlasTexture::8260085572924364953::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Quest Tracking/::1705684106
+down_d.tres::AtlasTexture::3992499292498379195::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_h.tres::AtlasTexture::8718703555101297384::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_n.tres::AtlasTexture::9148104600156384754::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_p.tres::AtlasTexture::3833727491688722474::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_hide_h.tres::AtlasTexture::967121400768589004::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_hide_n.tres::AtlasTexture::9013430496883157321::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_hide_p.tres::AtlasTexture::6814263167703079281::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_show_h.tres::AtlasTexture::3014091236970776622::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_show_n.tres::AtlasTexture::2582283524713972664::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+qt_show_p.tres::AtlasTexture::8475536384922144142::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+quest_border.tres::AtlasTexture::5008000477626500783::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+quest_track_panel.tres::AtlasTexture::6812855322533089646::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_d.tres::AtlasTexture::5000717965799765055::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_h.tres::AtlasTexture::7650594736925302447::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_n.tres::AtlasTexture::967330747872142021::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_p.tres::AtlasTexture::1189761494643868803::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Scroll/::1705684106
+down_h.tres::AtlasTexture::6312940572664927041::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_n.tres::AtlasTexture::543372649091383025::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+down_p.tres::AtlasTexture::4767642167959088474::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+rail.tres::AtlasTexture::5518661990982127677::1705697482::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slider_h_d.tres::AtlasTexture::6619869501739362006::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+slider_n.tres::AtlasTexture::388836062185457517::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_h.tres::AtlasTexture::2886926298632117919::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_n.tres::AtlasTexture::3827904412106680018::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+up_p.tres::AtlasTexture::1653518026088599656::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Small Links Panel and Icons/::1705684106
+character_h.tres::AtlasTexture::7285266317978919368::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+character_n.tres::AtlasTexture::5500431384392284012::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+character_p.tres::AtlasTexture::8294062754986106979::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+inventory_h.tres::AtlasTexture::1584455945680187837::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+inventory_n.tres::AtlasTexture::8539357294098631295::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+inventory_p.tres::AtlasTexture::147562858241369845::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+links_panel.tres::AtlasTexture::1380635360527947281::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mainmenu_h.tres::AtlasTexture::708921768032944564::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mainmenu_n.tres::AtlasTexture::2228430531813671339::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mainmenu_p.tres::AtlasTexture::6019456309939929345::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+missions_h.tres::AtlasTexture::5182175729794016436::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+missions_n.tres::AtlasTexture::8342808956397848655::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+missions_p.tres::AtlasTexture::4553326708290734008::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+skills_h.tres::AtlasTexture::2534943569385536624::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+skills_n.tres::AtlasTexture::5353014462145282610::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+skills_p.tres::AtlasTexture::5951621195688616685::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+social_h.tres::AtlasTexture::8218513005618524431::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+social_n.tres::AtlasTexture::7257461183167392590::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+social_p.tres::AtlasTexture::2619330227107287450::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+support_h.tres::AtlasTexture::4471383916206354399::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+support_n.tres::AtlasTexture::6307837114692361112::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+support_p.tres::AtlasTexture::4035933658186739937::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+talents_h.tres::AtlasTexture::7300190759206857721::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+talents_n.tres::AtlasTexture::7207420950605562799::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+talents_p.tres::AtlasTexture::641823960964734958::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+worldmap_h.tres::AtlasTexture::1796201656417108082::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+worldmap_n.tres::AtlasTexture::6564751006218424600::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+worldmap_p.tres::AtlasTexture::6966806382305002657::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Small NPC Bar/::1705684106
+snpcb_empty_frame.tres::AtlasTexture::7634913512573190184::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+snpcb_fill_hp.tres::AtlasTexture::8426143705427864378::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Small Player Bar/::1705684106
+spb_empty_frame.tres::AtlasTexture::4931165028723638374::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+spb_fill_hp.tres::AtlasTexture::6250517927656394140::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Social Panel/::1705684106
+blue_hide_h.tres::AtlasTexture::5113411002938901611::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+blue_hide_n.tres::AtlasTexture::2010424557223257219::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+blue_hide_p.tres::AtlasTexture::3258489525779492584::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+blue_show_h.tres::AtlasTexture::7504472723512358146::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+blue_show_n.tres::AtlasTexture::4232668818682365521::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+blue_show_p.tres::AtlasTexture::1414335271080596697::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+mail_icon.tres::AtlasTexture::3996079587333127613::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_base.tres::AtlasTexture::1996340908493201240::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_button_holder.tres::AtlasTexture::6344706392865643427::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_hide_h.tres::AtlasTexture::2044924514252703040::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_hide_n.tres::AtlasTexture::8018447852429023646::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_hide_p.tres::AtlasTexture::3887568823688152072::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_panel_merge.tres::AtlasTexture::6107878296808552074::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_show_h.tres::AtlasTexture::6103567854080322947::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_show_n.tres::AtlasTexture::7173397632614720236::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+sp_show_p.tres::AtlasTexture::9119682381109312854::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+vertical_border.tres::AtlasTexture::2524110524719081897::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Stats/::1705684106
+dd_h.tres::AtlasTexture::4458027261953879841::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+dd_n.tres::AtlasTexture::567664508310246772::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+dd_p.tres::AtlasTexture::4038638127224278815::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+drop_background.tres::AtlasTexture::5640730202061453650::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+drop_entry_highlight.tres::AtlasTexture::6324894935921509302::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+stats_carving.tres::AtlasTexture::7260484319320657531::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Target Buff-Debuff/::1705684106
+buff_debuff_frame_negative.tres::AtlasTexture::6596326747662476699::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+buff_debuff_frame_possitive.tres::AtlasTexture::8032614156443719358::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+cooldown.tres::AtlasTexture::8193975044019621220::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_bd_example_icon.tres::AtlasTexture::4813731589452847700::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_buff_debuff_mask.tres::AtlasTexture::104856687384361633::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Target Cast Bar/::1705684106
+casted_ability_example.tres::AtlasTexture::4416255524536822964::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_cast_bar_empty.tres::AtlasTexture::5771063371522015675::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_cast_bar_empty_merge.tres::AtlasTexture::1772633556478303408::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_cast_bar_portrait_frame.tres::AtlasTexture::8874368986713157026::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_cast_bar_portrait_mask.tres::AtlasTexture::17170969243685519::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_cast_fill.tres::AtlasTexture::7136345976198541903::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Target Frame/::1705684106
+faction_frame.tres::AtlasTexture::5900092031575458761::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+faction_icon.tres::AtlasTexture::1666047378408909327::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+faction_mask.tres::AtlasTexture::4203379576966066247::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_fill_hp.tres::AtlasTexture::5493391202213863460::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_frame_base.tres::AtlasTexture::4451111420100443769::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_level_circle.tres::AtlasTexture::4928864383500354735::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_portrait_example.tres::AtlasTexture::5864300075920695037::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_portrait_frame.tres::AtlasTexture::629052539279445527::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_portrait_mask.tres::AtlasTexture::8038051458844525997::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_blue.tres::AtlasTexture::7976677873856164932::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_cyan.tres::AtlasTexture::8308161887596132035::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_desaturated.tres::AtlasTexture::1612839907548279513::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_lightgreen.tres::AtlasTexture::5964479507886423231::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_orange.tres::AtlasTexture::986512781785735103::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_purple.tres::AtlasTexture::5674725195176633106::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+target_resource_fill_yellow.tres::AtlasTexture::8618404616001897769::1705697483::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Target of Target/::1705684106
+tot_base.tres::AtlasTexture::6748048911292792029::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tot_hp_fill.tres::AtlasTexture::3873514414201822163::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tot_merge1.tres::AtlasTexture::8258990817704309457::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tot_portrait_example.tres::AtlasTexture::2273594225336389251::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tot_portrait_frame.tres::AtlasTexture::5343471694234983459::1705697486::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tot_portrait_mask.tres::AtlasTexture::4923592593858117123::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI2_sheet/UI2.sprites/Tooltip/::1705684106
+item_border.tres::AtlasTexture::1195365481980679250::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+item_tooltip.tres::AtlasTexture::3034159809936929504::1705697485::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+tooltip_9_slice.tres::AtlasTexture::8053005852302199809::1705697484::0::1::::<><>::uid://c3efbgokar6qq::::res://assets/spritesheets/UI2_sheet/UI2.png
+::res://assets/spritesheets/UI_sheet.sprites/::1705612456
+1lrotate_128.tres::AtlasTexture::7267802717479543507::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+2move_128.tres::AtlasTexture::2213640941587616077::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+3rrotate_128.tres::AtlasTexture::3326756699524268245::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+4beam_128.tres::AtlasTexture::6322755801881656434::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+5missiles_128.tres::AtlasTexture::4961504806439075007::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+6target_128.tres::AtlasTexture::836169380167835288::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+barren.tres::AtlasTexture::1445806285116200270::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+big_frame.tres::AtlasTexture::1274679461693322836::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button1_hover.tres::AtlasTexture::5894059833513004312::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button1_off.tres::AtlasTexture::8670947214480387252::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button1_on.tres::AtlasTexture::4905084058958334119::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button2_hover.tres::AtlasTexture::4570839496684937433::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button2_off.tres::AtlasTexture::8331925643746790540::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button2_on.tres::AtlasTexture::3423201455667870780::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button3_hover.tres::AtlasTexture::3942341038817260922::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button3_off.tres::AtlasTexture::4406004140480205269::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+button3_on.tres::AtlasTexture::1349904980745615083::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+buttonNormal2.tres::AtlasTexture::8460953520844217316::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+buttonNormal.tres::AtlasTexture::2241451441335274026::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+buttonOver2.tres::AtlasTexture::5009222928453141923::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+buttonOver.tres::AtlasTexture::5718968085142683578::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+Button_bg.tres::AtlasTexture::1221990885866541022::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag1.tres::AtlasTexture::6901804488984551908::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag2.tres::AtlasTexture::987965482643735037::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag3.tres::AtlasTexture::3240929667650777347::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag4.tres::AtlasTexture::3270447370059998207::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag5.tres::AtlasTexture::7828571967791781153::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag6.tres::AtlasTexture::539832674817323889::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag7.tres::AtlasTexture::3191426393505203169::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag8.tres::AtlasTexture::3631457108218727831::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag9.tres::AtlasTexture::8608251186174015491::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag10.tres::AtlasTexture::4297221892416101604::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag11.tres::AtlasTexture::35556926789607653::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag12.tres::AtlasTexture::455944135651272593::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag13.tres::AtlasTexture::4199897043105502552::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag14.tres::AtlasTexture::4765963414552632610::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag15.tres::AtlasTexture::1751122966183701277::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag16.tres::AtlasTexture::8809221409023440018::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag17.tres::AtlasTexture::3605199904932370458::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+flag18.tres::AtlasTexture::7908252902375847144::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_beam_64.tres::AtlasTexture::849347109604637699::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_beam_128.tres::AtlasTexture::7322432512663168454::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_beam_256.tres::AtlasTexture::3520255443716043048::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_lrotate_64.tres::AtlasTexture::7216308152151994185::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_lrotate_128.tres::AtlasTexture::7616185472209285299::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_lrotate_256.tres::AtlasTexture::7650579476793262991::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_missiles_64.tres::AtlasTexture::7995812851519471418::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_missiles_128.tres::AtlasTexture::1899060705973003498::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_missiles_256.tres::AtlasTexture::7743776229327189199::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_move_64.tres::AtlasTexture::1042623871357717348::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_move_128.tres::AtlasTexture::5318425178402996286::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_move_256.tres::AtlasTexture::5501133255356954999::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_rrotate_64.tres::AtlasTexture::6814765483606788875::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_rrotate_128.tres::AtlasTexture::8975851674177979603::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_rrotate_256.tres::AtlasTexture::334174289330947858::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_target_64.tres::AtlasTexture::7801043891710748381::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_target_128.tres::AtlasTexture::5455330031215654879::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+gui_target_256.tres::AtlasTexture::4776336976459808089::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+hexBackground1.tres::AtlasTexture::2530490081105297457::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+hostile.tres::AtlasTexture::6534808627156495188::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+minimal.tres::AtlasTexture::2721470672197355382::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+planet1.tres::AtlasTexture::2224432419010418981::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+planet2.tres::AtlasTexture::2814913033066287602::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+planet3.tres::AtlasTexture::4636457371456999187::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+planet4.tres::AtlasTexture::6641485497401309165::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+reticle2.tres::AtlasTexture::8944193997076015447::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+reticle3.tres::AtlasTexture::5407418416974001519::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+reticle.tres::AtlasTexture::3460317994584940582::1705697483::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+shipPanel.tres::AtlasTexture::210707905270724561::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+terran.tres::AtlasTexture::5298958800398098309::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+titleText.tres::AtlasTexture::8410707020736104835::1705697482::0::1::::<><>::uid://c7c5edukf5utk::::res://assets/spritesheets/UI_sheet-0.png
+::res://assets/UI/::1705684105

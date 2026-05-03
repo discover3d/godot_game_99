@@ -1,0 +1,102 @@
+[gd_resource type="Theme" load_steps=15 format=3 uid="uid://cq8aavlwmfvxj"]
+
+[ext_resource type="StyleBox" uid="uid://dnh7m20ktof8r" path="res://Resources/Textures/MenuButtonActive.tres" id="1_ngs1d"]
+[ext_resource type="Texture2D" uid="uid://vj1avpub61a0" path="res://Assets/UI/Wood/Dropdown2.png" id="1_utdp7"]
+[ext_resource type="StyleBox" uid="uid://cfw2heueayiyc" path="res://Resources/Textures/WoodOpenPanel.tres" id="2_oylkw"]
+[ext_resource type="StyleBox" uid="uid://ylxxnhonygx0" path="res://Resources/Textures/WoodPanel.tres" id="3_qwdph"]
+[ext_resource type="FontFile" uid="uid://cjcdh3bdlgx32" path="res://Resources/Fonts/WoodDark.fnt" id="4_510is"]
+[ext_resource type="FontFile" uid="uid://baclmtkwd7c57" path="res://Resources/Fonts/WoodLight.fnt" id="4_g0lxv"]
+[ext_resource type="StyleBox" uid="uid://ohe3lin624p1" path="res://Resources/Textures/MenuButton.tres" id="5_j7vs0"]
+[ext_resource type="StyleBox" uid="uid://bfrklyfu7wxol" path="res://Resources/Textures/MenuButtonMargined.tres" id="7_y2sdm"]
+[ext_resource type="StyleBox" uid="uid://de0fw45xey577" path="res://Resources/Textures/ScrollThumb.tres" id="8_o7dwf"]
+[ext_resource type="StyleBox" uid="uid://cvhkrwrolbb05" path="res://Resources/Textures/ScrollBar.tres" id="9_slf3r"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_36b6m"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lqbun"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0vjir"]
+content_margin_left = 10.0
+content_margin_top = 28.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.25, 0.25, 0.25, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 8.0
+expand_margin_top = 32.0
+expand_margin_right = 8.0
+expand_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjt25"]
+content_margin_left = 10.0
+content_margin_top = 28.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.4, 0.4, 0.4, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 8.0
+expand_margin_top = 32.0
+expand_margin_right = 8.0
+expand_margin_bottom = 6.0
+
+[resource]
+default_font = ExtResource("4_510is")
+default_font_size = 32
+Button/constants/align_to_largest_stylebox = 1
+Button/fonts/font = ExtResource("4_510is")
+Button/styles/disabled = null
+Button/styles/focus = ExtResource("1_ngs1d")
+Button/styles/hover = ExtResource("1_ngs1d")
+Button/styles/normal = ExtResource("5_j7vs0")
+Button/styles/pressed = ExtResource("5_j7vs0")
+ColorPresetButton/icons/preset_bg = null
+ColorPresetButton/styles/preset_fg = null
+HBoxContainer/constants/separation = 16
+MarginContainer/constants/margin_bottom = 16
+MarginContainer/constants/margin_left = 16
+MarginContainer/constants/margin_right = 16
+MarginContainer/constants/margin_top = 16
+MenuButton/styles/normal = null
+OptionButton/constants/arrow_margin = 16
+OptionButton/constants/h_separation = 16
+OptionButton/fonts/font = ExtResource("4_510is")
+OptionButton/icons/arrow = ExtResource("1_utdp7")
+Panel/styles/panel = ExtResource("2_oylkw")
+PanelContainer/styles/panel = ExtResource("3_qwdph")
+PopupMenu/fonts/font = ExtResource("4_g0lxv")
+PopupMenu/icons/checked = null
+PopupMenu/icons/checked_disabled = null
+PopupMenu/icons/radio_checked = SubResource("ViewportTexture_36b6m")
+PopupMenu/icons/radio_checked_disabled = null
+PopupMenu/icons/radio_unchecked = SubResource("ViewportTexture_lqbun")
+PopupMenu/icons/radio_unchecked_disabled = null
+PopupMenu/icons/submenu = null
+PopupMenu/icons/submenu_mirrored = null
+PopupMenu/icons/unchecked = null
+PopupMenu/icons/unchecked_disabled = null
+PopupMenu/styles/hover = ExtResource("7_y2sdm")
+PopupMenu/styles/panel = ExtResource("3_qwdph")
+PopupPanel/styles/panel = ExtResource("3_qwdph")
+TooltipPanel/colors/title_color = Color(1, 1, 1, 1)
+VScrollBar/styles/grabber = ExtResource("8_o7dwf")
+VScrollBar/styles/grabber_highlight = ExtResource("8_o7dwf")
+VScrollBar/styles/grabber_pressed = ExtResource("8_o7dwf")
+VScrollBar/styles/scroll = ExtResource("9_slf3r")
+VSlider/styles/slider = ExtResource("9_slf3r")
+Window/colors/title_color = Color(1, 0.837132, 0.748969, 1)
+Window/colors/title_outline_modulate = Color(0, 0, 0, 1)
+Window/constants/close_h_offset = 18
+Window/constants/close_v_offset = 24
+Window/constants/resize_margin = 4
+Window/constants/title_height = 36
+Window/constants/title_outline_size = 0
+Window/styles/embedded_border = SubResource("StyleBoxFlat_0vjir")
+Window/styles/embedded_unfocused_border = SubResource("StyleBoxFlat_vjt25")

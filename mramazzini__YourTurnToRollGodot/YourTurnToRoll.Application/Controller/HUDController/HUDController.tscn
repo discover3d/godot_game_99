@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2qnjsogn0lg7"]
+
+[ext_resource type="Script" path="res://Controller/HUDController/HudController.cs" id="1_d8g3x"]
+
+[node name="HudController" type="Node"]
+script = ExtResource("1_d8g3x")
